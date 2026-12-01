@@ -647,5 +647,23 @@
       "https://bsos.umd.edu/featured-content/repeating-words-infants-boosts-language-development",
       "https://www.zerotothree.org/resource/it-takes-two-the-roots-of-language-learning/"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "question": "아빠, 그네 줄 완전 얼음이야! 근데 나무 의자는 안 차가워!",
+    "category": "과학·자연",
+    "media": "20261202-cold-swing.mp4",
+    "sources": [
+      "https://van.physics.illinois.edu/ask/listing/1829",
+      "https://van.physics.illinois.edu/ask/listing/44029",
+      "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html",
+      "https://www.iflscience.com/why-does-metal-feel-colder-than-wood-even-when-its-actually-the-same-temperature-76819",
+      "https://aps.org/learning-resources/getting-warmer-colder",
+      "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/52.10.html",
+      "https://www.nuffieldfoundation.org/sites/default/files/files/Melting%20ice%20-%20merged%20PDF.pdf",
+      "https://lifespan.org/centers-services/rhode-island-burn-center/burn-safety-playground",
+      "https://www.livescience.com/32237-will-your-tongue-really-stick-to-a-frozen-flagpole.html"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(쇠와 나무는 온도가 거의 같고 손의 따뜻함이 빠져나가는 속도 차이). 검증 지적 반영: '똑같다'→'거의 똑같다', '못 잰다'→'그대로 못 잰다', 얼음 실험 재료를 알루미늄 팬·두꺼운 냄비로, 여름엔 어른이 먼저 손등으로 확인"
   }
 ]
