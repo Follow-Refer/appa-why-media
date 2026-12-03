@@ -715,5 +715,23 @@
       "https://khpi.kidshealth.org/en/parent/1735.html",
       "https://babylab.cornell.edu/2024/08/06/keeping-the-protoconversation-going-our-new-vocal-turn-taking-papers-highlight-the-benefits-of-responding-to-babbling"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "question": "아빠! 하~ 하면 따뜻한데 후~ 하면 차가워!",
+    "category": "과학·자연",
+    "media": "20261204-warm-cool-breath.mp4",
+    "sources": [
+      "https://www.sciencefocus.com/science/why-does-blowing-hard-on-our-hands-cool-them-but-just-breathing-on-them-warm-them",
+      "https://www.cbsnews.com/pittsburgh/news/hot-and-cold-breath-hey-ray",
+      "https://van.physics.illinois.edu/ask/listing/787",
+      "https://engines.egr.uh.edu/episode/1796",
+      "https://www.physics.usyd.edu.au/super/physics_tut/activities/Thermal_Physics/Blowing.pdf",
+      "https://www.sciencetimes.com/articles/62327/20260806/why-does-blowing-air-fast-feel-cool-while-huffing-air-slowly-feels-warm.htm",
+      "https://www.nsta.org/science-and-children/science-and-children-january-2020/q-why-can-i-see-my-breath-cold-days",
+      "https://www.mentalfloss.com/science/weather/why-you-can-see-your-breath",
+      "https://van.physics.illinois.edu/ask/listing/738"
+    ],
+    "note": "6번 초록 콧물은 지난 회차와 같이 영상 기준(백혈구를 그려야 함)으로 건너뜀, 목록 바닥남 → 네 관문으로 직접 고름(입김 온도는 거의 같고 후~는 주변 찬 공기를 끌고 옴). 검증 지적 반영: '훨씬 찬·잔뜩'→'찬·많이', '똑같이'→'거의 똑같이', 구름 '같은 거'→'비슷', 여름 입김 '추운 날에만'→'주로', 팽창 냉각은 설명이 갈려 완화 표현 유지, 국 식히기·장갑 안전 문구 추가"
   }
 ]
