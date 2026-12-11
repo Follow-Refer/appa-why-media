@@ -1,998 +1,1018 @@
 [
- {
-  "date": "2026-09-27",
-  "question": "아빠, 달이 왜 자꾸 우리 따라와?",
-  "category": "과학·자연",
-  "media": "moon_parallax.mp4",
-  "sources": [
-   "NASA Science — Moon: Earth-Moon distance about 384,400 km",
-   "시차(parallax) 원리 — 천문학 교과 개념"
-  ]
- },
- {
-  "date": "2026-09-27",
-  "question": "아빠, 나뭇잎이 왜 빨개지고 노래져?",
-  "category": "과학·자연",
-  "media": "20260927-autumn-leaves.mp4",
-  "sources": [
-   "USDA Forest Service — Science of Fall Colors (https://www.fs.usda.gov/visit/fall-colors/science-of-fall-colors)",
-   "Iowa State Univ. Extension — The Science Behind Fall Color (https://yardandgarden.extension.iastate.edu/how-to/science-behind-fall-color)",
-   "Ohio State Univ. Ohioline — Fall Color (https://ohioline.osu.edu/factsheet/anr-0145)",
-   "NASA Earthdata — Why Do Leaves Change Color? (https://www.earthdata.nasa.gov/learn/data-in-action/why-do-leaves-change-color)",
-   "UC ANR — Fall colors (https://ucanr.edu/blog/real-dirt/article/fall-colors)",
-   "Morton Arboretum — Seasonal needle drop (https://mortonarb.org/plant-and-protect/tree-plant-care/plant-care-resources/seasonal-needle-drop/)",
-   "경향신문 2023-11-22 은행잎 단풍·떨켜 (https://www.khan.co.kr/national/national-general/article/202311222120025)"
-  ]
- },
- {
-  "date": "2026-09-27",
-  "question": "아빠, 이 글자 누가 만들었어?",
-  "category": "문화",
-  "media": "20260928-hangeul-mouth.mp4",
-  "sources": [
-   "한국민족문화대백과사전 — 훈민정음 (encykorea.aks.ac.kr/Article/E0065805)",
-   "한국민족문화대백과사전 — 훈민정음 28자모 (E0074518)",
-   "국사편찬위원회 우리역사넷 — 제자의 원리",
-   "국립한글박물관 웹진 2018.10 — 한글날 유래",
-   "국립민속박물관 — 한글 (28자→24자)"
-  ],
-  "note": "2026-09-27 아이 말·입 모양 영상으로 다시 씀 (구 20260928-hangeul-shapes.mp4)"
- },
- {
-  "date": "2026-09-27",
-  "question": "아빠, 돈은 누가 만들어?",
-  "category": "생활 경제",
-  "media": "20260927-money-journey.mp4",
-  "sources": [
-   "한국은행 — 화폐는 어떻게 사람들 손에 들어올까 (https://www.bok.or.kr/portal/bbs/P0000547/view.do?nttId=10085714&menuNo=200387)",
-   "한국은행 — 한국은행법을 통해 살펴보는 우리나라 화폐 (https://www.bok.or.kr/portal/bbs/P0000547/view.do?nttId=10067510&menuNo=200387)",
-   "KTV — 제조에서 폐기까지 돈의 일생 (https://www.ktv.go.kr/content/view?content_id=310402)",
-   "프라임경제 — 조폐공사 부여 제지본부 르포 (https://www.newsprime.co.kr/news/article/?no=333871)",
-   "이투데이 — 조폐공사 경산 화폐본부 르포 (https://www.etoday.co.kr/news/view/1243651)",
-   "경향신문 2019-06-19 조폐공사 (https://www.khan.co.kr/economy/economy-general/article/201906192115005)",
-   "서울신문 2026-01-13 손상화폐 폐기·교환 기준 (https://www.seoul.co.kr/news/economy/finance/2026/01/13/20260113500273)",
-   "KTV 카드뉴스 — 손상 화폐 폐기 (https://m.ktv.go.kr/program/again/view?content_id=515740)",
-   "이데일리 2023 — 손상 지폐 대부분 소각 (https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02036886635774232)"
-  ]
- },
- {
-  "date": "2026-09-28",
-  "question": "아빠, 귀뚜라미는 입으로 노래해?",
-  "category": "과학·자연",
-  "media": "20260928-cricket-song.mp4",
-  "sources": [
-   "Smithsonian — Why Don't Female Crickets Chirp?",
-   "WSU Ask Dr. Universe — Why do crickets make sound?",
-   "소년한국일보 — 귀뚜라미·방아깨비·여치·메뚜기",
-   "한국민족문화대백과사전 — 귀뚜라미",
-   "Old Farmer's Almanac / ScienceABC — Dolbear's law"
-  ]
- },
- {
-  "date": "2026-09-28",
-  "question": "아빠, 내 손 봐! 왜 쭈글쭈글해졌어?",
-  "category": "과학·자연",
-  "media": "",
-  "sources": [
-   "Wilder-Smith 2003 Muscle & Nerve — Water-immersion wrinkling is due to vasoconstriction",
-   "Kareklas et al. 2013 Biology Letters — Water-induced finger wrinkles improve handling of wet objects",
-   "Haseleu et al. 2014 PLOS One (재현 실패)",
-   "Davis 2021 PLOS One (악력 감소 재지지)",
-   "Cleveland Clinic — Why water makes your skin look like a prune",
-   "Sci Rep 2022 — wrinkle onset ~3.5 min at 40°C"
-  ],
-  "topic_no": 1,
-  "note": "보류: 손가락 속 단면을 그려야 해서 영상 기준에 안 맞음 (고양이 눈으로 교체)"
- },
- {
-  "date": "2026-09-28",
-  "question": "엄마, 나 왜 자꾸 딸꾹 해? 안 멈춰!",
-  "category": "과학·자연",
-  "media": "",
-  "sources": [
-   "Cleveland Clinic — Hiccups",
-   "StatPearls NBK538225 — Hiccups",
-   "Merck Manual — Hiccups",
-   "UCL News 2019 — newborn hiccups & brain development",
-   "BJGP 2016 — hiccups review"
-  ],
-  "topic_no": 2,
-  "note": "보류: 몸속을 그려야 해서 영상 기준에 안 맞음 (2026-09-28 그림자로 교체)"
- },
- {
-  "date": "2026-09-28",
-  "question": "아빠, 얘가 자꾸 나 따라와!",
-  "category": "과학·자연",
-  "media": "20260928-shadow-follows.mp4",
-  "sources": [
-   "NZ Science Learning Hub — Light and shadows",
-   "EBSCO Research Starters — Shadow",
-   "Exploratorium — Outdoor Shadows",
-   "California Academy of Sciences — Which way is north (shadow length)",
-   "UIUC Physics Van — multiple light sources, multiple shadows"
-  ],
-  "topic_no": 3
- },
- {
-  "date": "2026-09-28",
-  "question": "아빠, 고양이 눈에 불 켜졌어!",
-  "category": "과학·자연",
-  "media": "20260928-cat-eyes.mp4",
-  "sources": [
-   "Texas Parks & Wildlife — Eyeshine",
-   "The Conversation — Why do cats' eyes glow in the dark",
-   "Wikipedia — Tapetum lucidum / Cat senses",
-   "Panthera — Spooky science: glowing eyes of cats",
-   "Sci Rep 2018 — eyeshine only when dark-adapted"
-  ],
-  "topic_no": 14
- },
- {
-  "date": "2026-09-29",
-  "question": "아빠, 빨대 부러졌어!",
-  "category": "과학·자연",
-  "media": "20260929-straw.mp4",
-  "sources": [
-   "IOP Spark — Reappearing coin",
-   "IOP — Vanishing coin"
-  ]
- },
- {
-  "date": "2026-09-29",
-  "question": "아빠, 모기는 왜 나만 물어?",
-  "category": "과학·자연",
-  "media": "20260929-mosquito.mp4",
-  "sources": [
-   "Rockefeller Univ — Why mosquitoes bite some people more (2022)",
-   "Cell 2022 De Obaldia et al.",
-   "NIH Research Matters",
-   "EPA — Mosquito life cycle",
-   "Pitt Immunology — why bites itch"
-  ]
- },
- {
-  "date": "2026-09-29",
-  "question": "아빠, 풍선 날아갔어! 하늘 끝까지 가?",
-  "category": "과학·자연",
-  "media": "20260929-balloon.mp4",
-  "sources": [
-   "BalloonHQ — release study (Burchette)",
-   "UCAR — weather balloons",
-   "Sci Rep 2019 — marine debris seabirds",
-   "CPSC — latex balloon choking"
-  ]
- },
- {
-  "date": "2026-11-05",
-  "question": "아빠, 내 코가 보여!",
-  "category": "과학·자연",
-  "media": "20261105-nose-see.mp4",
-  "sources": [
-   "Live Science 2026-01 — Why don't you usually see your nose? (M. Webster, UNR)",
-   "IFLScience 2026-04 — binocular transparency (E. Quiroga Rodríguez review)",
-   "CEENTA — why can't I see my nose",
-   "Britannica — Human sensory reception (adaptation to clothing pressure)"
-  ]
- },
- {
-  "date": "2026-11-06",
-  "question": "아빠, 내가 하면 왜 안 간지러워?",
-  "category": "과학·자연",
-  "media": "20261106-self-tickle.mp4",
-  "sources": [
-   "Blakemore, Frith & Wolpert 1999, J Cogn Neurosci 11:551 — robot delay 0~300ms / rotation 0~90°",
-   "Blakemore, Wolpert & Frith 1998, Nature Neuroscience 1:635 — cerebellum, central cancellation; delay 0~200ms progressive",
-   "Weiskrantz, Elliott & Darlington 1971, Nature 230:598 — tickling oneself",
-   "Scientific American — Why can't a person tickle himself? (S-J Blakemore, UCL)",
-   "UCL News 2016 — Why can't I tickle myself?",
-   "BrainFacts.org 2021 — Unraveling the mysteries of tickling"
-  ]
- },
- {
-  "date": "2026-11-07",
-  "question": "아빠, 나 아침엔 더 커?",
-  "category": "과학·자연",
-  "media": "20261107-morning-height.mp4",
-  "sources": [
-   "Tyrrell, Reilly & Troup 1985, Spine 10(2):161 — mean circadian variation 19.3mm (1.1%), 54% lost in first hour",
-   "Leatt, Reilly & Troup 1986, BJSM 20(3):119 — circadian variation mean 14.4mm",
-   "Voss & Bailey 1997, Arch Dis Child 77:319 — schoolchildren, loss mostly in morning, none after ~6h",
-   "Arch Dis Child 78(4):395 letter (Univ. Liverpool) — overnight gain 19.3mm, disc water content",
-   "Meijer et al. 2024, Radiation Oncology 19:166 — pediatric spine length shortens over day, disc fluid loss",
-   "Jentzsch et al. 2020, Scientific Reports — discs up to ~2cm (~1% height) daily",
-   "Zhu et al. 2015, Korean J Radiol — lumbar disc height/T2 decrease morning→evening",
-   "NASA — Spinal Ultrasound Investigation (up to 3% taller, return on Earth)",
-   "Space.com / Scientific American 2013 — up to 3%, 1.8m → ~5cm, normal after months"
-  ]
- },
- {
-  "date": "2026-11-08",
-  "question": "아빠도 하품했다!",
-  "category": "과학·자연",
-  "media": "20261108-yawn-catch.mp4",
-  "sources": [
-   "Helt, Eigsti, Snyder & Fein 2010, Child Development 81(5):1620 — 120 children 1-6y; 0/20 age1, 1/20 age2, 7/20 age4, 8/20 age5-6 (UConn Today 2010; ScienceDaily 2010; Scientific American)",
-   "Cordoni, Favilli & Palagi 2021, Dev Psychobiol doi:10.1002/dev.22094 — contagion in preschoolers earlier than thought",
-   "Norscia et al. 2025, Human Nature doi:10.1007/s12110-025-09488-8 — toddlers 10-36 months in nursery",
-   "Norscia & Palagi 2011, PLoS ONE 6(12):e28472 — 109 adults, kin>friends>acquaintances>strangers, strangers longer latency",
-   "Provine 2005, American Scientist 93 — fetal yawning by end of first trimester; reading about yawning 30% vs 11%",
-   "Provine 1986, Ethology 72:109; Smithsonian — reading/thinking about yawns triggers yawns; function still unexplained",
-   "Duke Health 2014 (Bartholomew & Cirulli) — contagious yawning still largely unexplained",
-   "Joly-Mascheroni, Senju & Shepherd 2008, Biol Lett 4:446 — 21/29 dogs; National Geographic 2008; Romero 2013 PLOS ONE"
-  ]
- },
- {
-  "date": "2026-11-16",
-  "question": "아빠, 손이 할머니 손 됐어!",
-  "category": "과학·자연",
-  "media": "20261116-wrinkly-fingers.mp4",
-  "sources": [
-   "Lewis & Pickering 1936 Clinical Science (PopSci·Nature News 2013 경유)",
-   "O'Riain 1973 BMJ — wrinkle test of nerve function",
-   "Wilder-Smith & Chow 2003 Muscle & Nerve — vasoconstriction",
-   "Kareklas et al. 2013 Biology Letters / Newcastle Univ. press release (12% faster wet marbles)",
-   "Haseleu et al. 2014 PLoS ONE (재현 실패)",
-   "Laytin & German 2025 J Mech Behav Biomed Mater (Science News, SN Explores — same pattern)",
-   "The Conversation/Bond Univ. Curious Kids 2019 (hands & feet only, ~3.5–5 min)",
-   "Martimiano et al. 2025 Skin Pharmacol Physiol (onset 2.1–37 min)",
-   "The Scientist 2023 — The Science Behind Pruney Fingers"
-  ],
-  "note": "9/28 보류분(단면 영상)을 손·발·팔을 같은 물 속에 나란히 두는 장면으로 다시 만듦"
- },
- {
-  "date": "2026-11-16",
-  "question": "아빠, 거울 속 나는 왼손 들었어!",
-  "category": "과학·자연",
-  "media": "20261116-mirror-hand.mp4",
-  "sources": [
-   "https://www.sciencefocus.com/science/why-do-mirrors-reverse-left-and-right-not-up-and-down/",
-   "https://www.wtamu.edu/~cbaird/sq/2013/01/05/why-do-mirrors-flip-left-to-right-and-not-up-to-down/",
-   "https://math.ucr.edu/home/baez/physics/General/Mirrors/mirrors.html",
-   "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors",
-   "https://phys.libretexts.org/Courses/Bowdoin_College/Phys1140%3A_Introductory_Physics_II%3A_Part_2/02%3A_Geometric_Optics_and_Image_Formation/2.02%3A_Images_Formed_by_Plane_Mirrors"
-  ]
- },
- {
-  "date": "2026-11-17",
-  "question": "아빠, 귤에 하얀 실 왜 있어?",
-  "category": "과학·자연",
-  "media": "20261117-tangerine-strings.mp4",
-  "sources": [
-   "https://www.pref.ehime.jp/uploaded/attachment/74172.pdf",
-   "https://irrec.ifas.ufl.edu/flcitrus/pdfs/short_course_and_workshop/maturity_and_packinghouse_procedures/Fruit_Structure_and_Composition.pdf",
-   "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20251122/should-you-remove-the-white-threads-on-tangerines-heres-what-experts-say",
-   "https://kormedi.com/2765088/",
-   "https://m.dailian.co.kr/news/view/1585722",
-   "https://www.maff.go.jp/j/pr/aff/1701/spe1_05.html",
-   "https://lady.khan.co.kr/cooking/article/202611060700001",
-   "https://organismalbio.biosci.gatech.edu/?p=6012"
-  ]
- },
- {
-  "date": "2026-11-18",
-  "question": "Rise and shine!",
-  "category": "appa say",
-  "media": "20261118-say-rise-and-shine.mp4",
-  "sources": [
-   "https://www.merriam-webster.com/dictionary/rise%20and%20shine",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/shine_1",
-   "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/rise_2",
-   "https://www.britannica.com/dictionary/sleepyhead",
-   "https://ilabs.uw.edu/wp-content/uploads/kuhl_2003_pnas_1532872100.pdf",
-   "https://pubmed.ncbi.nlm.nih.gov/12861072/",
-   "https://www.washington.edu/news/2003/02/20/researchers-learning-about-language-learning/"
-  ]
- },
- {
-  "date": "2026-11-18",
-  "question": "아빠, 달이 왜 낮에 나왔어?",
-  "category": "과학·자연",
-  "media": "20261118-daytime-moon.mp4",
-  "sources": [
-   "https://www.nasa.gov/feature/episode-19-we-asked-a-nasa-scientist-why-can-you-see-the-moon-during-the-day",
-   "https://www.livescience.com/why-moon-visible-daytime",
-   "https://www.sciencefocus.com/science/why-is-the-moon-sometimes-visible-during-the-day",
-   "https://www.nationalgeographicla.com/espacio/2023/08/por-que-la-luna-se-puede-ver-de-dia",
-   "https://science.nasa.gov/moon/moon-phases/",
-   "https://www.astronomy.com/science/why-doesnt-the-moonrise-time-change-by-the-same-amount-of-time-each-day/",
-   "https://www.kasi.re.kr/file/1764661238731_1.pdf",
-   "https://www.livescience.com/34335-see-stars-daytime.html"
-  ]
- },
- {
-  "date": "2026-11-19",
-  "question": "아빠, 여기서 바다 소리 나!",
-  "category": "과학·자연",
-  "media": "20261119-seashell-sound.mp4",
-  "sources": [
-   "https://www.livescience.com/33041-why-do-seashells-sound-like-the-ocean.html",
-   "https://alumni.berkeley.edu/california-magazine/july-august-2007-summer-travel-issue/glad-you-asked/",
-   "https://theconversation.com/curious-kids-why-do-seashells-sound-like-the-ocean-when-you-put-them-to-your-ear-188650",
-   "https://www.sciencefocus.com/the-human-body/why-does-the-inside-of-a-shell-sound-like-the-sea",
-   "https://www.sciencefocus.com/the-human-body/when-you-hold-a-shell-to-your-ear-what-makes-the-sea-sound/",
-   "https://askdruniverse.wsu.edu/2016/08/25/seashell/"
-  ]
- },
- {
-  "date": "2026-11-19",
-  "question": "Be gentle.",
-  "category": "appa say",
-  "media": "20261119-say-be-gentle.mp4",
-  "sources": [
-   "https://www.oxfordlearnersdictionaries.com/definition/english/gentle",
-   "https://www.dictionary.com/browse/gentle",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/nice",
-   "https://www.merriam-webster.com/dictionary/nice%20and",
-   "https://health.clevelandclinic.org/how-to-prepare-toddler-for-new-baby",
-   "https://www.zerotothree.org/resource/when-is-he-going-back-in-your-belly-how-to-help-older-siblings-adjust-to-the-new-baby/",
-   "https://www.texashealth.org/baby-care/Toddler/a-soft-touch",
-   "https://www.irishtimes.com/health/your-family/2026/06/01/my-toddler-constantly-touches-her-baby-sisters-head-sometimes-roughly/"
-  ]
- },
- {
-  "date": "2026-11-20",
-  "question": "아빠, 배에서 꼬르륵 했어!",
-  "category": "과학·자연",
-  "media": "20261120-tummy-rumble.mp4",
-  "note": "소재 6(초록 콧물)은 백혈구를 그려야 해서 영상 기준에 안 맞아 건너뜀",
-  "sources": [
-   "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
-   "https://www.livescience.com/health/food-diet/why-do-our-stomachs-growl",
-   "https://askdruniverse.wsu.edu/2025/10/16/tummy-rumble-im-hungry/",
-   "https://www.mentalfloss.com/science/biology/why-does-my-stomach-rumble-when-im-hungry",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137267",
-   "https://www.frontiersin.org/articles/10.3389/fphar.2010.00145/pdf",
-   "https://www.health.harvard.edu/blog/stomachs-growl-noses-run-and-yawning-is-contagious-ever-wonder-why-202307192955",
-   "https://www.merriam-webster.com/dictionary/borborygmus"
-  ]
- },
- {
-  "date": "2026-11-20",
-  "question": "Buckle up.",
-  "category": "appa say",
-  "media": "20261120-say-buckle-up.mp4",
-  "sources": [
-   "https://www.merriam-webster.com/dictionary/buckle%20up",
-   "https://www.dictionary.com/browse/buckle-up",
-   "https://www.vocabulary.com/dictionary/buckle%20up",
-   "https://news.mit.edu/2018/conversation-boost-childrens-brain-response-language-0214",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5945324",
-   "https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats"
-  ]
- },
- {
-  "date": "2026-11-21",
-  "question": "아빠, 나 멈췄는데 세상이 빙글빙글 돌아!",
-  "category": "과학·자연",
-  "media": "20261121-spin-dizzy.mp4",
-  "note": "소재 목록 바닥남(6번 초록 콧물은 11/20에 영상 기준으로 건너뜀) → 네 관문으로 직접 고름",
-  "sources": [
-   "https://www.imperial.ac.uk/news/130786/ballet-dancers-brains-adapt-stop-them/",
-   "https://www.sciencedaily.com/releases/2013/09/130926204725.htm",
-   "https://www.livescience.com/33828-spinning-dizzy.html",
-   "https://www.popsci.com/why-do-i-feel-dizzy-after-spinning",
-   "https://www.livescience.com/61795-ice-skating-brain-spin-dizzy.html",
-   "https://openbooks.lib.msu.edu/introneuroscience1/chapter/vestibular-system/",
-   "https://www.faasafety.gov/files/notices/2014/Dec/SA17_Spatial_Disorientation.pdf",
-   "https://teachmeanatomy.info/head/organs/ear/inner-ear/",
-   "https://www.kenhub.com/en/library/anatomy/inner-ear"
-  ]
- },
- {
-  "date": "2026-11-21",
-  "question": "Let's clean up.",
-  "category": "appa say",
-  "media": "20261121-say-lets-clean-up.mp4",
-  "sources": [
-   "https://www.oxfordlearnersdictionaries.com/definition/english/clean-up",
-   "https://www.oxfordlearnersdictionaries.com/definition/american_english/clean-up_2",
-   "https://www.merriam-webster.com/dictionary/cleanup",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/tidy_2",
-   "https://www.oxfordlearnersdictionaries.com/us/definition/english/tidy_1",
-   "https://developingchild.harvard.edu/wp-content/uploads/2024/10/HCDC_ServeReturn_for_Parents_Caregivers_2019.pdf",
-   "https://www.gse.harvard.edu/ideas/usable-knowledge/17/11/how-caregivers-can-boost-young-brains"
-  ]
- },
- {
-  "date": "2026-11-23",
-  "question": "아빠, 코 막으니까 딸기 맛이 없어졌어!",
-  "category": "과학·자연",
-  "media": "20261123-nose-pinch-flavor.mp4",
-  "sources": [
-   "https://www.nidcd.nih.gov/health/taste-disorders",
-   "https://www.nidcd.nih.gov/health/smell-disorders",
-   "https://www.scientificamerican.com/article/bring-science-home-jelly-bean-taste-smell/",
-   "https://fi.edu/en/jelly-bean-taste-test",
-   "https://news.cuanschutz.edu/news-stories/unlocking-the-science-of-taste",
-   "https://www.amnh.org/explore/ology/brain/taste-a-smell-test2/what-to-do",
-   "https://news.yale.edu/2015/11/09/yale-team-charts-flavor-s-favored-flow",
-   "https://www.ncbi.nlm.nih.gov/books/NBK10896/",
-   "https://goaskalice.columbia.edu/answered-questions/why-cant-i-taste-when-i-have-cold"
-  ]
- },
- {
-  "date": "2026-11-23",
-  "question": "Bath time!",
-  "category": "appa say",
-  "media": "20261123-say-bath-time.mp4",
-  "sources": [
-   "https://www.oxfordlearnersdictionaries.com/us/definition/english/bath_1",
-   "https://www.larousse.fr/dictionnaires/anglais-francais/bathtime/990863",
-   "https://www.britannica.com/dictionary/bath",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/nice",
-   "https://www.merriam-webster.com/dictionary/nice%20and",
-   "https://www.nhs.uk/start-for-life/baby/learning-to-talk/learning-to-talk-0-to-6-months/",
-   "https://extension.missouri.edu/publications/gh6136",
-   "https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/"
-  ]
- },
- {
-  "date": "2026-11-24",
-  "question": "아빠, 내 코 한쪽만 숨 쉬어!",
-  "category": "과학·자연",
-  "media": "20261124-one-nostril.mp4",
-  "note": "소재 목록 바닥남(1~11 모두 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름. 3~6세는 비주기가 덜 규칙적이라는 연구가 있어 아이 장면은 옆으로 누운 자세 효과로 설명",
-  "sources": [
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5053491",
-   "https://pubmed.ncbi.nlm.nih.gov/609283/",
-   "https://health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril",
-   "https://www.livescience.com/breathing-nose-sides",
-   "https://www.henryford.com/blog/2026/06/why-your-nose-is-stuffy-at-night",
-   "https://utmb.edu/mdnews/podcast/episode/little-known-nose-facts",
-   "https://www.snuh.org/health/nMedInfo/nView.do?medid=BB000163",
-   "https://www.sciencefocus.com/the-human-body/why-does-only-one-nostril-get-blocked-when-youre-sick/",
-   "https://pubmed.ncbi.nlm.nih.gov/1481656/",
-   "https://scilit.com/publications/40d14bc0a17c958c2092e204bf3d63c7",
-   "https://scielo.br/j/rsbf/a/t9qfQwwpkXKQmCddFJJjfcb/abstract/?lang=en"
-  ]
- },
- {
-  "date": "2026-11-24",
-  "question": "Let's bundle up.",
-  "category": "appa say",
-  "media": "20261124-say-bundle-up.mp4",
-  "sources": [
-   "https://www.merriam-webster.com/dictionary/bundle%20up",
-   "https://britannica.com/dictionary/eb/word-of-the-day/2019/02/11",
-   "https://www.dictionary.com/browse/bundle-up",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/bundle_1",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/zip-up",
-   "https://www.teachingenglish.org.uk/article/multi-word-verbs-learner-problems"
-  ]
- },
- {
-  "date": "2026-11-25",
-  "question": "Just a minute.",
-  "category": "appa say",
-  "media": "20261125-say-just-a-minute.mp4",
-  "sources": [
-   "https://www.merriam-webster.com/dictionary/just%20a%20minute",
-   "https://www.merriam-webster.com/dictionary/wait/just%20a%20minute",
-   "https://www.dictionary.com/browse/just-a-minute",
-   "https://www.ldoceonline.com/dictionary/wait-a-minute-second-moment-etc",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/minute1_1",
-   "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/minute1_1"
-  ]
- },
- {
-  "date": "2026-11-25",
-  "question": "아빠, 벌써 깜깜해! 해님 벌써 자러 갔어?",
-  "category": "과학·자연",
-  "media": "20261125-early-sunset.mp4",
-  "sources": [
-   "https://aa.usno.navy.mil/faq/rs_solstices",
-   "https://www.scientificamerican.com/article/the-winter-solstice-has-a-surprising-secret/",
-   "https://www.timeanddate.com/astronomy/earliest-sunset.html",
-   "https://www.segye.com/newsView/20161124003095",
-   "https://m.seoul.co.kr/news/2023/12/18/20231218500117",
-   "https://www.bom.gov.au/news-and-media/solstices-equinoxes-and-the-seasons"
-  ],
-  "note": "소재 목록 바닥남 → 네 관문으로 직접 고름(가장 일찍 해 지는 날은 동지가 아니라 12월 초). 서울 시각은 NOAA 계산식으로 확인"
- },
- {
-  "date": "2026-11-26",
-  "question": "아빠, 분홍 비누가 하얀 거품 됐어!",
-  "category": "과학·자연",
-  "media": "20261126-white-foam.mp4",
-  "sources": [
-   "https://howeverythingworks.org/?p=1690",
-   "https://olhardigital.com.br/2024/02/25/ciencia-e-espaco/por-que-a-espuma-e-branca/",
-   "https://archive.imascientist.org.uk/chlorinem11-zone/question/why-is-it-that-no-matter-what-color-bubble-bath-you-use-the-bubbles-are-always-white.html",
-   "https://livescience.com/why-is-snow-white.html",
-   "https://www.popsci.com/science/why-snow-is-white/",
-   "https://www.uu.edu/blog/2001/why-is-water-clear-but-when-it-freezes-it-is-often-white-as-in-snow/",
-   "https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html",
-   "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/why-are-clouds-white",
-   "https://www.scientificamerican.com/article/why-do-clouds-turn-gray-b/"
-  ],
-  "note": "소재 목록 바닥남 → 네 관문으로 직접 고름. 거울 김 서림 낙서 소재는 출처 두 곳이 엇갈려 건너뜀"
- },
- {
-  "date": "2026-11-26",
-  "question": "Open wide.",
-  "category": "appa say",
-  "media": "20261126-say-open-wide.mp4",
-  "sources": [
-   "https://learnersdictionary.com/definition/open",
-   "https://www.merriam-webster.com/dictionary/open",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/open_2",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/wide_2",
-   "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/toothbrushing-tips-for-young-children.aspx",
-   "https://dental.sa.gov.au/advice/spit-dont-rinse-kids"
-  ]
- },
- {
-  "date": "2026-11-27",
-  "question": "아빠, 철봉 냄새가 내 손에 묻었어!",
-  "category": "과학·자연",
-  "media": "20261127-metal-smell.mp4",
-  "sources": [
-   "https://www.nature.com/news/2006/061023/full/news061023-7.html",
-   "https://news.vt.edu/articles/2006/11/2006-611.html",
-   "https://www.sciencedaily.com/releases/2006/10/061018150716.htm",
-   "https://chemistryworld.com/news/the-smell-of-filthy-lucre/3003980.article",
-   "https://www.ufz.de/index.php?en=35733",
-   "https://application.wiley-vch.de/contents/jc_2002/2006/z602100_s.pdf"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름. 검증 지적 반영: 장갑 끼고 매달리기→문지르기, 벗겨진 칠 피하기"
- },
- {
-  "date": "2026-11-27",
-  "question": "Let's burp you.",
-  "category": "appa say",
-  "media": "20261127-say-lets-burp-you.mp4",
-  "sources": [
-   "https://www.merriam-webster.com/dictionary/burp",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/burp_1",
-   "https://learnersdictionary.com/definition/burp",
-   "https://kidshealth.org/en/parents/burping.html",
-   "https://www.unicef.org/parenting/child-care/how-to-burp-baby",
-   "https://www.cdc.gov/act-early/milestones/4-months.html",
-   "https://kidshealth.org/en/parents/c47m.html"
-  ]
- },
- {
-  "date": "2026-11-28",
-  "question": "아빠, 도토리가 두 개 됐어!",
-  "category": "과학·자연",
-  "media": "20261128-crossed-fingers.mp4",
-  "sources": [
-   "https://www.illusionsindex.org/i/aristotle-s-illusion",
-   "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095423799",
-   "https://academic.oup.com/brain/article/136/3/782/319487",
-   "https://www.popsci.com/story/science/head-trip-aristotle-illusion/",
-   "https://isle.hanover.edu/isle2/Ch14Touch/Ch14Aristotle.html",
-   "https://classics.mit.edu/Aristotle/dreams.html",
-   "https://www.scientificamerican.com/article/touching-illusions-2008-05/",
-   "https://iris.unito.it/handle/2318/31446"
-  ],
-  "note": "소재 목록 바닥남 → 네 관문으로 직접 고름(아리스토텔레스 착각). 검증 지적 반영: 단정 완화, 이름 유래 인과 수정, 주운 도토리 씻기·동생 질식 주의 보강"
- },
- {
-  "date": "2026-11-28",
-  "question": "Hold my hand.",
-  "category": "appa say",
-  "media": "20261128-say-hold-my-hand.mp4",
-  "sources": [
-   "https://www.merriam-webster.com/dictionary/hold%20hands",
-   "https://learnersdictionary.com/definition/hand",
-   "https://www.oxfordlearnersdictionaries.com/us/definition/english/way_1",
-   "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/pedestrian-safety-tips-for-families.aspx",
-   "https://www.healthychildren.org/English/ages-stages/baby/pages/newborn-reflexes.aspx",
-   "https://www.nationwidechildrens.org/conditions/health-library/newborn-reflexes",
-   "https://my.clevelandclinic.org/health/articles/23265-newborn-reflexes",
-   "https://medlineplus.gov/ency/article/003292.htm"
-  ]
- },
- {
-  "date": "2026-11-30",
-  "question": "아빠, 깜깜했는데 이제 곰돌이가 보여!",
-  "category": "과학·자연",
-  "media": "20261130-dark-eyes.mp4",
-  "sources": [
-   "https://www.scientificamerican.com/article/experts-eyes-adjust-to-darkness/",
-   "https://pressbooks.cuny.edu/sensationandperception/chapter/dark-adaptation/",
-   "https://open.lib.umn.edu/sensationandperception/chapter/light-transduction-draft/",
-   "https://epsych.msstate.edu/biological/eye/about/19.html",
-   "https://www.cns.nyu.edu/~david/courses/perception/demos/demo-adaptation.html",
-   "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/12_afh_ch11.pdf",
-   "https://www.mentalfloss.com/science/body/why-did-pirates-wear-eye-patches",
-   "https://www.iflscience.com/you-probably-believe-the-myth-about-why-pirates-wore-eye-patches-70246",
-   "https://www.childrensmuseum.org/stories/why-pirates-wear-eye-patch",
-   "https://nps.gov/articles/dark-adaptation-of-the-human-eye-and-the-value-of-red-flashlights.htm"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(어둠 적응은 눈마다 따로). 검증 지적 반영: '다 맞춰짐'→'거의 다', 불 켜면 '처음부터'→'꽤 다시', 가린 눈은 '먼저 깨어나기 시작', 수면안대·손 오목하게 덮기"
- },
- {
-  "date": "2026-11-30",
-  "question": "Wash your hands first.",
-  "category": "appa say",
-  "media": "20261130-say-wash-your-hands-first.mp4",
-  "sources": [
-   "https://www.oxfordlearnersdictionaries.com/us/definition/english/wash-up",
-   "https://www.merriam-webster.com/dictionary/wash%20up",
-   "https://www.dictionary.com/browse/wash-up",
-   "https://blogs.cdc.gov/publichealthmatters/?p=11847",
-   "https://cdc.gov/digital-social-media-tools/cdctv/fight-germs-wash-hands/fight-germs-wash-hands-transcript.html",
-   "https://hopkinsmedicine.org/health/wellness-and-prevention/new-parents-and-newborns-are-visitors-ok",
-   "https://www.wakemed.org/pregnancy-protecting-your-baby-from-germs"
-  ]
- },
- {
-  "date": "2026-12-01",
-  "question": "아빠, 숟가락 속에 내가 거꾸로 있어!",
-  "category": "과학·자연",
-  "media": "20261201-spoon-flip.mp4",
-  "sources": [
-   "https://www.scientificamerican.com/article/distorted-images/",
-   "https://nightsky.jpl.nasa.gov/documents/839/TTKMirrors.pdf",
-   "https://www.sciencefocus.com/science/why-is-your-reflection-upside-down-in-a-spoon/",
-   "https://www.ipm.org/show/amomentofscience/2022-12-07/reflections-in-a-spoon",
-   "https://van.physics.illinois.edu/ask/listing/17466",
-   "https://www.skyatnightmagazine.com/advice/why-does-telescope-show-everything-upside-down",
-   "https://www.sciencebuddies.org/stem-activities/curved-mirrors"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(숟가락 안쪽은 위아래+좌우). 검증 지적 반영: 초점 '한 점'→'초점 근처에서 엇갈리게', '거울과 달리' 명시, 흔들기는 차가 멈췄을 때나 집에서"
- },
- {
-  "date": "2026-12-01",
-  "question": "All done?",
-  "category": "appa say",
-  "media": "20261201-say-all-done.mp4",
-  "sources": [
-   "https://www.oxfordlearnersdictionaries.com/definition/english/done",
-   "https://www.merriam-webster.com/dictionary/done",
-   "https://www.dictionary.com/browse/done",
-   "https://www.cambridge.org/core/product/10B3EE0531F60826E6315380E02B222E",
-   "https://bsos.umd.edu/featured-content/repeating-words-infants-boosts-language-development",
-   "https://www.zerotothree.org/resource/it-takes-two-the-roots-of-language-learning/"
-  ]
- },
- {
-  "date": "2026-12-02",
-  "question": "아빠, 그네 줄 완전 얼음이야! 근데 나무 의자는 안 차가워!",
-  "category": "과학·자연",
-  "media": "20261202-cold-swing.mp4",
-  "sources": [
-   "https://van.physics.illinois.edu/ask/listing/1829",
-   "https://van.physics.illinois.edu/ask/listing/44029",
-   "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html",
-   "https://www.iflscience.com/why-does-metal-feel-colder-than-wood-even-when-its-actually-the-same-temperature-76819",
-   "https://aps.org/learning-resources/getting-warmer-colder",
-   "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/52.10.html",
-   "https://www.nuffieldfoundation.org/sites/default/files/files/Melting%20ice%20-%20merged%20PDF.pdf",
-   "https://lifespan.org/centers-services/rhode-island-burn-center/burn-safety-playground",
-   "https://www.livescience.com/32237-will-your-tongue-really-stick-to-a-frozen-flagpole.html"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(쇠와 나무는 온도가 거의 같고 손의 따뜻함이 빠져나가는 속도 차이). 검증 지적 반영: '똑같다'→'거의 똑같다', '못 잰다'→'그대로 못 잰다', 얼음 실험 재료를 알루미늄 팬·두꺼운 냄비로, 여름엔 어른이 먼저 손등으로 확인"
- },
- {
-  "date": "2026-12-02",
-  "question": "Night night.",
-  "category": "appa say",
-  "media": "20261202-say-night-night.mp4",
-  "sources": [
-   "https://www.merriam-webster.com/dictionary/night%20night",
-   "https://www.dictionary.com/browse/night-night",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/tight_2",
-   "https://www.merriam-webster.com/dictionary/sleep%20tight",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/sleep_1",
-   "https://opentextbooks.rug.nl/americanenglishphonetics2/chapter/9-3-1-distribution-of-glottally-reinforced-and-glottaled-stops/"
-  ]
- },
- {
-  "date": "2026-12-03",
-  "question": "아빠, 귤이 둥둥 떠! 근데 껍질 깐 건 가라앉았어!",
-  "category": "과학·자연",
-  "media": "20261203-tangerine-float.mp4",
-  "sources": [
-   "https://blog.doublehelix.csiro.au/orange-life-jacket",
-   "https://www.chem.ox.ac.uk/files/floatandsinkpdf",
-   "https://www.cbsnews.com/pittsburgh/news/hey-ray-explaining-the-archimedes-principle",
-   "https://propagatelearning.rbge.ac.uk/pluginfile.php/82719/mod_label/intro/Investigating%20Buoyancy.pdf",
-   "https://archive.imascientist.org.uk/cobaltj11-zone/question/why-is-it-that-when-a-orange-peel-is-on-the-orange-it-floats-and-when-it-is-off-it-sinks.html",
-   "https://irrec.ifas.ufl.edu/flcitrus/pdfs/short_course_and_workshop/maturity_and_packinghouse_procedures/Fruit_Structure_and_Composition.pdf",
-   "https://irrec.ifas.ufl.edu/flcitrus/pdfs/short_course_and_workshop/citrus_flowering_97/Petracek-Peel_Morphology_and_Fruit_Blemishes.pdf",
-   "https://pubs.rsc.org/en/content/articlehtml/2024/sm/d3sm01511d",
-   "https://orangebook.tetrapak.com/chapter/orange-juice-quality-and-categories",
-   "https://encyclopedia.com/manufacturing/news-wires-white-papers-and-books/life-vest",
-   "https://adventure.howstuffworks.com/outdoor-activities/water-sports/life-jacket2.htm"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(껍질 벗기면 더 가벼운데 가라앉음, 껍질=구명조끼). 검증 지적 반영: 공인 출처는 오렌지 기준이라 귤은 '대개·경우가 많아요'로 완화, CBS는 피츠버그 지역 방송 오렌지 하나로 명시, 공기는 '특히 하얀 부분', 구명조끼는 '스펀지'→'폭신한 판'(물 안 들어감)"
- },
- {
-  "date": "2026-12-03",
-  "question": "Your turn.",
-  "category": "appa say",
-  "media": "20261203-say-your-turn.mp4",
-  "sources": [
-   "https://www.oxfordlearnersdictionaries.com/definition/english/turn_2",
-   "https://www.merriam-webster.com/dictionary/turn",
-   "https://www.merriam-webster.com/dictionary/wait%20one's%20turn",
-   "https://news.mit.edu/2018/conversation-boost-childrens-brain-response-language-0214",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5945324",
-   "https://developingchild.harvard.edu/resources/podcasts/the-brain-architects-podcast-serve-and-return-supporting-the-foundation",
-   "https://khpi.kidshealth.org/en/parent/1735.html",
-   "https://babylab.cornell.edu/2024/08/06/keeping-the-protoconversation-going-our-new-vocal-turn-taking-papers-highlight-the-benefits-of-responding-to-babbling"
-  ]
- },
- {
-  "date": "2026-12-04",
-  "question": "아빠! 하~ 하면 따뜻한데 후~ 하면 차가워!",
-  "category": "과학·자연",
-  "media": "20261204-warm-cool-breath.mp4",
-  "sources": [
-   "https://www.sciencefocus.com/science/why-does-blowing-hard-on-our-hands-cool-them-but-just-breathing-on-them-warm-them",
-   "https://www.cbsnews.com/pittsburgh/news/hot-and-cold-breath-hey-ray",
-   "https://van.physics.illinois.edu/ask/listing/787",
-   "https://engines.egr.uh.edu/episode/1796",
-   "https://www.physics.usyd.edu.au/super/physics_tut/activities/Thermal_Physics/Blowing.pdf",
-   "https://www.sciencetimes.com/articles/62327/20260806/why-does-blowing-air-fast-feel-cool-while-huffing-air-slowly-feels-warm.htm",
-   "https://www.nsta.org/science-and-children/science-and-children-january-2020/q-why-can-i-see-my-breath-cold-days",
-   "https://www.mentalfloss.com/science/weather/why-you-can-see-your-breath",
-   "https://van.physics.illinois.edu/ask/listing/738"
-  ],
-  "note": "6번 초록 콧물은 지난 회차와 같이 영상 기준(백혈구를 그려야 함)으로 건너뜀, 목록 바닥남 → 네 관문으로 직접 고름(입김 온도는 거의 같고 후~는 주변 찬 공기를 끌고 옴). 검증 지적 반영: '훨씬 찬·잔뜩'→'찬·많이', '똑같이'→'거의 똑같이', 구름 '같은 거'→'비슷', 여름 입김 '추운 날에만'→'주로', 팽창 냉각은 설명이 갈려 완화 표현 유지, 국 식히기·장갑 안전 문구 추가"
- },
- {
-  "date": "2026-12-04",
-  "question": "Look, it's snowing!",
-  "category": "appa say",
-  "media": "20261204-say-its-snowing.mp4",
-  "sources": [
-   "https://learnersdictionary.com/definition/snow",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/snow_2",
-   "https://www.merriam-webster.com/dictionary/snow",
-   "https://www.dictionary.com/browse/snow"
-  ]
- },
- {
-  "date": "2026-12-05",
-  "question": "아빠, 저 별은 반짝반짝 안 해!",
-  "category": "과학·자연",
-  "media": "20261205-planet-no-twinkle.mp4",
-  "sources": [
-   "https://britannica.com/science/Why-Do-Stars-Twinkle",
-   "https://www.scientificamerican.com/article/why-do-stars-twinkle/",
-   "https://earthsky.org/astronomy-essentials/why-dont-planets-twinkle-as-stars-do/",
-   "https://www.hko.gov.hk/en/education/earth-science/optical-phenomena/00356-why-do-stars-twinkle.html",
-   "https://news.wisc.edu/curiosities-why-do-stars-appear-to-twinkle-in-the-night-sky",
-   "https://www.esa.int/ESA_Multimedia/Videos/2022/09/Starstruck",
-   "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-november-27-to-december-4-2026/",
-   "https://www.cambridge.org/turnleft/pages/the_planets/jupiter_and_saturn_2026",
-   "https://www.skyatnightmagazine.com/news/stargazing-december-2026",
-   "https://astro.kasi.re.kr/kor/life/pageView/7?mm=12&yyyy=2026"
-  ],
-  "note": "소재 목록 바닥남 → 네 관문으로 직접 고름. 김 서린 창문 손가락 글씨는 원리 출처 2곳 확인 안 돼 건너뜀. 검증 지적 반영: '흐린 별'→'밝은 별', '토성 하나'→'초저녁엔 토성 하나뿐', 행성은 '맨눈엔 점 같아도 사실은 작은 동그라미', 우주비행사 문장을 ESA 인용 쪽으로, 찻길 안전·욕실 불 문구 추가"
- },
- {
-  "date": "2026-12-05",
-  "question": "Careful, it's hot.",
-  "category": "appa say",
-  "media": "20261205-say-careful-its-hot.mp4",
-  "sources": [
-   "https://dictionary.cambridge.org/dictionary/english/careful",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/careful",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/hot_1",
-   "https://dictionary.cambridge.org/dictionary/english/hot",
-   "https://www.merriam-webster.com/dictionary/hot",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/cool_2",
-   "https://dictionary.cambridge.org/dictionary/english/cool",
-   "https://www.merriam-webster.com/dictionary/blow",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/blow_1"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "question": "아빠, 물이 빙글빙글 돌면서 구멍으로 들어가!",
-  "category": "과학·자연",
-  "media": "20261207-bath-swirl.mp4",
-  "sources": [
-   "https://www.scientificamerican.com/article/can-somebody-finally-sett/",
-   "https://www.livescience.com/physics-mathematics/does-water-drain-in-different-directions-in-the-northern-and-southern-hemispheres",
-   "https://theconversation.com/does-the-direction-water-rotates-down-the-drain-depend-on-which-hemisphere-youre-in-debunking-the-coriolis-effect-in-your-sink-208761",
-   "https://www.technologyreview.com/2012/10/24/183079/",
-   "https://www.nature.com/articles/1961080b0",
-   "https://www.irishtimes.com/news/the-clockwise-antipodean-twirl-of-coriolis-1.250899",
-   "https://www.gi.alaska.edu/alaska-science-forum/bathtub-vortex-0",
-   "https://www.nsta.org/journals/science-and-children/science-and-children-february-2019/why-does-water-swirl-when-it-goes",
-   "https://www.sbs.com.au/news/article/northern-hemisphere-or-southern-the-toilets-drain-the-same/g3dsvyw05",
-   "https://www.kma.go.kr/download_01/typhoon/typwhitebook_2025.pdf",
-   "https://www.bom.gov.au/resources/learn-and-explore/tropical-cyclone-knowledge-centre/what-is-a-tropical-cyclone"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(욕조 소용돌이는 북반구 방향이 아니라 남은 흐름·저은 쪽). 검증 지적 반영: 북쪽→북반구, 남은 흐름 '하루 넘게 남음'→'다 사라지려면 하루 넘게 걸리기도', MIT 통 지름·20분 추가, 호주는 '몇 년 뒤', 아이 말 '돌고 있어'→'움직이고 있어', 반전 둘째 문장을 '같은 세면대도 날마다 다른 쪽', 물 빠지는 동안 곁에 있기"
- },
- {
-  "date": "2026-12-07",
-  "question": "Way to go!",
-  "category": "appa say",
-  "media": "20261207-say-way-to-go.mp4",
-  "sources": [
-   "https://www.merriam-webster.com/dictionary/way%20to%20go",
-   "https://www.dictionary.com/browse/way-to-go",
-   "https://greensdictofslang.com/entry/awsh42q",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/break_2",
-   "https://www.merriam-webster.com/dictionary/take%20a%20break",
-   "https://kidshealth.org/en/parents/tummy-time.html",
-   "https://www.aboutkidshealth.ca/tummytime",
-   "https://www.cdc.gov/act-early/milestones-in-action/4-months.html",
-   "https://www.healthychildren.org/english/ages-stages/baby/pages/Developmental-Milestones-3-Months.aspx"
-  ]
- },
- {
-  "date": "2026-12-08",
-  "question": "Arms up!",
-  "category": "appa say",
-  "media": "20261208-say-arms-up.mp4",
-  "sources": [
-   "https://www.oxfordlearnersdictionaries.com/definition/english/up_1",
-   "https://dictionary.cambridge.org/dictionary/english/up",
-   "https://www.merriam-webster.com/dictionary/hooray",
-   "https://dictionary.cambridge.org/dictionary/english/hooray",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/dressed",
-   "https://dictionary.cambridge.org/dictionary/english/dressed",
-   "https://www.merriam-webster.com/dictionary/peekaboo",
-   "https://raisingchildren.net.au/newborns/videos/how-to-dress-a-newborn",
-   "https://www.asha.org/public/speech/development/Parent-Stim-Activities/",
-   "https://www.education.sa.gov.au/parents-and-families/curriculum-and-learning/early-years/learning-with-your-child-greatstart/getting-ready/dressing-your-baby"
-  ]
- },
- {
-  "date": "2026-12-08",
-  "question": "아빠, 어제 그린 하트가 거울에 또 나왔어!",
-  "category": "과학·자연",
-  "media": "20261208-mirror-heart.mp4",
-  "sources": [
-   "https://www.nature.com/articles/086416d0",
-   "https://www.nature.com/articles/086516a0",
-   "https://www.nature.com/articles/090619c0",
-   "https://www.nature.com/articles/086585c0",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6562358",
-   "https://gizmodo.com/the-science-of-leaving-ominous-messages-on-bathroom-mir-5677085",
-   "https://www.thenakedscientists.com/articles/questions/why-does-soap-stop-mirrors-fogging",
-   "https://www.mcgill.ca/oss/node/1820",
-   "https://askdruniverse.wsu.edu/2021/02/26/mirrors-fog-breathe/",
-   "https://www.ojp.gov/pdffiles1/nij/225327.pdf"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(김 서린 거울의 숨은 그림, breath figures). 검증 지적 반영: '기름 자국으로 그대로'→'흔적으로 숨어', 원인은 '기름이 묻거나 때가 닦여 표면이 달라짐', '씻어도 기름'→'땀과 기름기', 1911 Giltay 편지를 반전 근거로, 용어는 '불렸어요', 손바닥 도장 활동은 두 번째 출처 부족으로 뺌"
- },
- {
-  "date": "2026-12-09",
-  "question": "아빠, 장갑 안에 난로 들었어? 엄청 따뜻해!",
-  "category": "과학·자연",
-  "media": "20261209-mitten-warm.mp4",
-  "sources": [
-   "https://beyondpenguins.ehe.osu.edu/?p=2919",
-   "https://www.nsta.org/lesson-plan/mitten-problem",
-   "https://www.nsta.org/resources/formative-assessment-probes-mitten-problem",
-   "https://ascd.org/el/articles/what-do-kids-know-and-misunderstand-about-science",
-   "https://www.scientificamerican.com/article/stay-warm-with-thermal-insulation/",
-   "https://www.scientificamerican.com/article/how-do-arctic-animals-stay-warm/",
-   "https://www.questacon.edu.au/learn-and-play/activities/keep-your-cool",
-   "https://www.questacon.edu.au/learn-and-play/activities/ice-insulation",
-   "https://van.physics.illinois.edu/ask/listing/1610",
-   "https://www.tes.com/news/snowman-science",
-   "https://www.tes.com/news/iceman-cometh",
-   "https://www.tes.com/magazine/archive/ice-n-easy-experiment",
-   "https://scientificamerican.com/article/build-a-cooler/"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(장갑은 열을 안 만들고 붙잡아 둠, 장갑 씌운 얼음이 더 늦게 녹음). 검증 지적 반영: 반전 순서를 얼음 먼저로, '따뜻한 공기'→'열', '미국 과학 수업'→'과학 선생님들이 쓰는 문항', 영국 학교 일화는 출처 하나라 일반화, 활동 '같은 크기 얼음·대개·입에 넣지 않게', 장갑 두 겹 '너무 꽉 끼면 오히려 차가워질 수 있어'"
- },
- {
-  "date": "2026-12-09",
-  "question": "Can you find the milk?",
-  "category": "appa say",
-  "media": "20261209-say-find-the-milk.mp4",
-  "sources": [
-   "https://repository.bilkent.edu.tr/items/59c5454a-743e-407e-8fa0-7ef05d9705bb/full",
-   "https://www.npr.org/sections/ed/2016/10/03/494931608/how-to-spark-learning-everywhere-kids-go-starting-with-the-grocery-store",
-   "https://growingupnyc.cityofnewyork.us/brainbuilding/cart-vision/",
-   "https://www.slq.qld.gov.au/blog/language-boosting-supermarket",
-   "https://www.merriam-webster.com/simple/find",
-   "https://www.britannica.com/dictionary/find",
-   "https://www.merriam-webster.com/dictionary/look%20for",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/shopping-cart",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/trolley",
-   "https://www.merriam-webster.com/dictionary/trolley",
-   "https://opentextbooks.rug.nl/americanenglishphonetics2/chapter/12-3-1-approximants-l/",
-   "https://www.teachingenglish.org.uk/professional-development/teachers/teaching-knowledge-database/t-w/weak-forms"
-  ]
- },
- {
-  "date": "2026-12-10",
-  "question": "아빠, 내 손에 불 켜졌어! 빨개!",
-  "category": "과학·자연",
-  "media": "20261210-hand-glow.mp4",
-  "sources": [
-   "https://howeverythingworks.org/?p=1272",
-   "https://science.ca/scientists/viewactivity.php?aID=10",
-   "https://www.livescience.com/62724-blood-in-your-veins-not-blue.html",
-   "https://www.bu.edu/articles/2024/using-light-to-monitor-blood-pressure-and-track-cancer-treatment",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4482362",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5653719",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5476943/",
-   "https://magazine.medlineplus.gov/article/getting-an-accurate-read-on-pulse-oximeters",
-   "https://www.ncbi.nlm.nih.gov/books/NBK470348/",
-   "https://www.nist.gov/node/1880866",
-   "https://www.health.mn.gov/people/newbornscreening/materials/pulseoxdosdonts.pdf",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3085071"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(손전등 빛 중 빨간 빛이 가장 많이 손을 빠져나옴, 맥박산소측정기도 같은 원리). 검증 지적 반영: '거의 빨간 빛뿐'→'대부분', 반전 둘째 문장을 병원 손가락 집게로, mm 숫자 삭제('몇 배 깊이'), 셀로판지 결과 완화, 얇은 곳 밝기 문장은 배경에서 뺌, 귓불 비출 때 눈 주의"
- },
- {
-  "date": "2026-12-10",
-  "question": "Let's change your diaper.",
-  "category": "appa say",
-  "media": "20261210-say-change-your-diaper.mp4",
-  "sources": [
-   "https://www.oxfordlearnersdictionaries.com/definition/english/diaper",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/nappy",
-   "https://www.dictionary.com/browse/diaper",
-   "https://merriam-webster.com/dictionary/diaper",
-   "https://www.merriam-webster.com/dictionary/change%20a%20baby",
-   "https://www.merriam-webster.com/dictionary/nice%20and",
-   "https://www.dictionary.com/browse/nice?s=t",
-   "https://www.merriam-webster.com/dictionary/upsy-daisy",
-   "https://www.dictionary.com/browse/upsy-daisy",
-   "https://headstart.gov/publication/early-social-interactions-build-connections-brain",
-   "https://www.nhs.uk/start-for-life/baby/baby-basics/caring-for-your-baby/changing-a-nappy",
-   "https://ladb.uga.edu/activity/baby-talk",
-   "https://fipp.ncdhhs.gov/wp-content/uploads/First-Pages-Diaper-Changes-Accessible-English-Plain-Text.pdf"
-  ]
- },
- {
-  "date": "2026-12-11",
-  "question": "아빠, 한쪽 눈 감으니까 손가락이 점프했어!",
-  "category": "과학·자연",
-  "media": "20261211-finger-jump.mp4",
-  "sources": [
-   "https://ibl.kb.nl/article/0000000120738/1/1/4",
-   "https://my.clevelandclinic.org/health/articles/dominant-eye",
-   "https://www.allaboutvision.com/eye-care/eye-tests/dominant-eye-test/",
-   "https://aao.org/eye-health/anatomy/eye-dominance",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9676015/",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2912965",
-   "https://pressbooks.cuny.edu/sensationandperception/chapter/binocular-disparity/",
-   "https://www.scientificamerican.com/article/exploring-the-depths-of-vision/",
-   "https://aao.org/museum-eye-openers/experiment-different-views",
-   "https://letstalkscience.ca/volunteer-hands-on-activities/hole-in-hand-and-other-eye-related-tricks",
-   "https://www.sciencebuddies.org/teacher-resources/lesson-plans/two-eyes-are-better-than-one"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(가리킬 때 손가락은 주로 쓰는 눈 기준, 열에 예닐곱 오른눈, 오른손잡이 넷에 하나~셋에 하나 왼눈: Cleveland Clinic 1999 자료 약 24%, Bourassa 1996 34%). 검증 지적 반영: '한쪽 눈으로만'→'한쪽 눈 기준으로', 검지 맞대기→연필 끝 맞대기+주의, 배경 2문단 '두 눈 뜨고 볼 때 자리에', '~대요' 반복 줄임, 아빠 대장 눈은 '해 보니까'. 영상: 검지 세운 손이 가운데 손가락처럼 보이지 않게 접힌 손가락·엄지 그림"
- },
- {
-  "date": "2026-12-11",
-  "question": "Here we go!",
-  "category": "appa say",
-  "media": "20261211-say-here-we-go.mp4",
-  "sources": [
-   "https://www.merriam-webster.com/dictionary/here%20we%20go",
-   "https://www.ldoceonline.com/dictionary/here-we-go",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/here-we-go",
-   "https://www.vocabulary.com/dictionary/hold%20tight",
-   "https://www.dictionary.com/browse/hold-on",
-   "https://myhealth.alberta.ca/speech-language-hearing/child-speech-and-language/for-babies-and-toddlers/learning-together-babies-toddlers",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8048438",
-   "https://developingchild.harvard.edu/key-concept/serve-and-return/"
-  ],
-  "note": "놀이터 그네 장면(지난 7편: 기저귀·마트·옷입기·칭찬·뜨거움·눈·차례와 겹치지 않음). 검증 지적 반영: 유모차를 그네가 닿지 않는 곳에(안전), 보건 안내 출처를 앨버타주로 명시, 발음 억양 '끝은 살짝 내림', 겨울이라 '볕 좋은 낮'. 영상: 그네 줄·아이를 한 몸으로 회전시켜 팔다리 늘어남 방지."
- },
- {
-  "date": "2026-12-12",
-  "question": "Shh, the baby's sleeping.",
-  "category": "appa say",
-  "media": "20261212-say-shh-baby-sleeping.mp4",
-  "sources": [
-   "https://www.britannica.com/dictionary/sh",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/shh",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/shush",
-   "https://www.dictionary.com/browse/shush",
-   "https://www.merriam-webster.com/dictionary/inside%20voice",
-   "https://www.dictionary.com/browse/inside-voice",
-   "https://www.merriam-webster.com/dictionary/outside%20voice",
-   "https://www.oxfordlearnersdictionaries.com/definition/english/tiptoe_2",
-   "https://www.merriam-webster.com/dictionary/tiptoe"
-  ],
-  "note": "거실·둘째 낮잠 장면(지난 7편: 눈·뜨거움·칭찬·옷입기·마트·기저귀·그네와 겹치지 않음). 검증 지적 반영: inside voice는 '1970년대부터 쓰인 기록'(사전 등재 아님), 아기는 방에서 자는 것으로 위치 통일, '집 안 목소리'→'실내 목소리'. 영상: 블록이 첫째 다리와 겹치지 않게, 입에 댄 손에 윤곽선."
- }
+  {
+    "date": "2026-09-27",
+    "question": "아빠, 달이 왜 자꾸 우리 따라와?",
+    "category": "과학·자연",
+    "media": "moon_parallax.mp4",
+    "sources": [
+      "NASA Science — Moon: Earth-Moon distance about 384,400 km",
+      "시차(parallax) 원리 — 천문학 교과 개념"
+    ]
+  },
+  {
+    "date": "2026-09-27",
+    "question": "아빠, 나뭇잎이 왜 빨개지고 노래져?",
+    "category": "과학·자연",
+    "media": "20260927-autumn-leaves.mp4",
+    "sources": [
+      "USDA Forest Service — Science of Fall Colors (https://www.fs.usda.gov/visit/fall-colors/science-of-fall-colors)",
+      "Iowa State Univ. Extension — The Science Behind Fall Color (https://yardandgarden.extension.iastate.edu/how-to/science-behind-fall-color)",
+      "Ohio State Univ. Ohioline — Fall Color (https://ohioline.osu.edu/factsheet/anr-0145)",
+      "NASA Earthdata — Why Do Leaves Change Color? (https://www.earthdata.nasa.gov/learn/data-in-action/why-do-leaves-change-color)",
+      "UC ANR — Fall colors (https://ucanr.edu/blog/real-dirt/article/fall-colors)",
+      "Morton Arboretum — Seasonal needle drop (https://mortonarb.org/plant-and-protect/tree-plant-care/plant-care-resources/seasonal-needle-drop/)",
+      "경향신문 2023-11-22 은행잎 단풍·떨켜 (https://www.khan.co.kr/national/national-general/article/202311222120025)"
+    ]
+  },
+  {
+    "date": "2026-09-27",
+    "question": "아빠, 이 글자 누가 만들었어?",
+    "category": "문화",
+    "media": "20260928-hangeul-mouth.mp4",
+    "sources": [
+      "한국민족문화대백과사전 — 훈민정음 (encykorea.aks.ac.kr/Article/E0065805)",
+      "한국민족문화대백과사전 — 훈민정음 28자모 (E0074518)",
+      "국사편찬위원회 우리역사넷 — 제자의 원리",
+      "국립한글박물관 웹진 2018.10 — 한글날 유래",
+      "국립민속박물관 — 한글 (28자→24자)"
+    ],
+    "note": "2026-09-27 아이 말·입 모양 영상으로 다시 씀 (구 20260928-hangeul-shapes.mp4)"
+  },
+  {
+    "date": "2026-09-27",
+    "question": "아빠, 돈은 누가 만들어?",
+    "category": "생활 경제",
+    "media": "20260927-money-journey.mp4",
+    "sources": [
+      "한국은행 — 화폐는 어떻게 사람들 손에 들어올까 (https://www.bok.or.kr/portal/bbs/P0000547/view.do?nttId=10085714&menuNo=200387)",
+      "한국은행 — 한국은행법을 통해 살펴보는 우리나라 화폐 (https://www.bok.or.kr/portal/bbs/P0000547/view.do?nttId=10067510&menuNo=200387)",
+      "KTV — 제조에서 폐기까지 돈의 일생 (https://www.ktv.go.kr/content/view?content_id=310402)",
+      "프라임경제 — 조폐공사 부여 제지본부 르포 (https://www.newsprime.co.kr/news/article/?no=333871)",
+      "이투데이 — 조폐공사 경산 화폐본부 르포 (https://www.etoday.co.kr/news/view/1243651)",
+      "경향신문 2019-06-19 조폐공사 (https://www.khan.co.kr/economy/economy-general/article/201906192115005)",
+      "서울신문 2026-01-13 손상화폐 폐기·교환 기준 (https://www.seoul.co.kr/news/economy/finance/2026/01/13/20260113500273)",
+      "KTV 카드뉴스 — 손상 화폐 폐기 (https://m.ktv.go.kr/program/again/view?content_id=515740)",
+      "이데일리 2023 — 손상 지폐 대부분 소각 (https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02036886635774232)"
+    ]
+  },
+  {
+    "date": "2026-09-28",
+    "question": "아빠, 귀뚜라미는 입으로 노래해?",
+    "category": "과학·자연",
+    "media": "20260928-cricket-song.mp4",
+    "sources": [
+      "Smithsonian — Why Don't Female Crickets Chirp?",
+      "WSU Ask Dr. Universe — Why do crickets make sound?",
+      "소년한국일보 — 귀뚜라미·방아깨비·여치·메뚜기",
+      "한국민족문화대백과사전 — 귀뚜라미",
+      "Old Farmer's Almanac / ScienceABC — Dolbear's law"
+    ]
+  },
+  {
+    "date": "2026-09-28",
+    "question": "아빠, 내 손 봐! 왜 쭈글쭈글해졌어?",
+    "category": "과학·자연",
+    "media": "",
+    "sources": [
+      "Wilder-Smith 2003 Muscle & Nerve — Water-immersion wrinkling is due to vasoconstriction",
+      "Kareklas et al. 2013 Biology Letters — Water-induced finger wrinkles improve handling of wet objects",
+      "Haseleu et al. 2014 PLOS One (재현 실패)",
+      "Davis 2021 PLOS One (악력 감소 재지지)",
+      "Cleveland Clinic — Why water makes your skin look like a prune",
+      "Sci Rep 2022 — wrinkle onset ~3.5 min at 40°C"
+    ],
+    "topic_no": 1,
+    "note": "보류: 손가락 속 단면을 그려야 해서 영상 기준에 안 맞음 (고양이 눈으로 교체)"
+  },
+  {
+    "date": "2026-09-28",
+    "question": "엄마, 나 왜 자꾸 딸꾹 해? 안 멈춰!",
+    "category": "과학·자연",
+    "media": "",
+    "sources": [
+      "Cleveland Clinic — Hiccups",
+      "StatPearls NBK538225 — Hiccups",
+      "Merck Manual — Hiccups",
+      "UCL News 2019 — newborn hiccups & brain development",
+      "BJGP 2016 — hiccups review"
+    ],
+    "topic_no": 2,
+    "note": "보류: 몸속을 그려야 해서 영상 기준에 안 맞음 (2026-09-28 그림자로 교체)"
+  },
+  {
+    "date": "2026-09-28",
+    "question": "아빠, 얘가 자꾸 나 따라와!",
+    "category": "과학·자연",
+    "media": "20260928-shadow-follows.mp4",
+    "sources": [
+      "NZ Science Learning Hub — Light and shadows",
+      "EBSCO Research Starters — Shadow",
+      "Exploratorium — Outdoor Shadows",
+      "California Academy of Sciences — Which way is north (shadow length)",
+      "UIUC Physics Van — multiple light sources, multiple shadows"
+    ],
+    "topic_no": 3
+  },
+  {
+    "date": "2026-09-28",
+    "question": "아빠, 고양이 눈에 불 켜졌어!",
+    "category": "과학·자연",
+    "media": "20260928-cat-eyes.mp4",
+    "sources": [
+      "Texas Parks & Wildlife — Eyeshine",
+      "The Conversation — Why do cats' eyes glow in the dark",
+      "Wikipedia — Tapetum lucidum / Cat senses",
+      "Panthera — Spooky science: glowing eyes of cats",
+      "Sci Rep 2018 — eyeshine only when dark-adapted"
+    ],
+    "topic_no": 14
+  },
+  {
+    "date": "2026-09-29",
+    "question": "아빠, 빨대 부러졌어!",
+    "category": "과학·자연",
+    "media": "20260929-straw.mp4",
+    "sources": [
+      "IOP Spark — Reappearing coin",
+      "IOP — Vanishing coin"
+    ]
+  },
+  {
+    "date": "2026-09-29",
+    "question": "아빠, 모기는 왜 나만 물어?",
+    "category": "과학·자연",
+    "media": "20260929-mosquito.mp4",
+    "sources": [
+      "Rockefeller Univ — Why mosquitoes bite some people more (2022)",
+      "Cell 2022 De Obaldia et al.",
+      "NIH Research Matters",
+      "EPA — Mosquito life cycle",
+      "Pitt Immunology — why bites itch"
+    ]
+  },
+  {
+    "date": "2026-09-29",
+    "question": "아빠, 풍선 날아갔어! 하늘 끝까지 가?",
+    "category": "과학·자연",
+    "media": "20260929-balloon.mp4",
+    "sources": [
+      "BalloonHQ — release study (Burchette)",
+      "UCAR — weather balloons",
+      "Sci Rep 2019 — marine debris seabirds",
+      "CPSC — latex balloon choking"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "question": "아빠, 내 코가 보여!",
+    "category": "과학·자연",
+    "media": "20261105-nose-see.mp4",
+    "sources": [
+      "Live Science 2026-01 — Why don't you usually see your nose? (M. Webster, UNR)",
+      "IFLScience 2026-04 — binocular transparency (E. Quiroga Rodríguez review)",
+      "CEENTA — why can't I see my nose",
+      "Britannica — Human sensory reception (adaptation to clothing pressure)"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "question": "아빠, 내가 하면 왜 안 간지러워?",
+    "category": "과학·자연",
+    "media": "20261106-self-tickle.mp4",
+    "sources": [
+      "Blakemore, Frith & Wolpert 1999, J Cogn Neurosci 11:551 — robot delay 0~300ms / rotation 0~90°",
+      "Blakemore, Wolpert & Frith 1998, Nature Neuroscience 1:635 — cerebellum, central cancellation; delay 0~200ms progressive",
+      "Weiskrantz, Elliott & Darlington 1971, Nature 230:598 — tickling oneself",
+      "Scientific American — Why can't a person tickle himself? (S-J Blakemore, UCL)",
+      "UCL News 2016 — Why can't I tickle myself?",
+      "BrainFacts.org 2021 — Unraveling the mysteries of tickling"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "question": "아빠, 나 아침엔 더 커?",
+    "category": "과학·자연",
+    "media": "20261107-morning-height.mp4",
+    "sources": [
+      "Tyrrell, Reilly & Troup 1985, Spine 10(2):161 — mean circadian variation 19.3mm (1.1%), 54% lost in first hour",
+      "Leatt, Reilly & Troup 1986, BJSM 20(3):119 — circadian variation mean 14.4mm",
+      "Voss & Bailey 1997, Arch Dis Child 77:319 — schoolchildren, loss mostly in morning, none after ~6h",
+      "Arch Dis Child 78(4):395 letter (Univ. Liverpool) — overnight gain 19.3mm, disc water content",
+      "Meijer et al. 2024, Radiation Oncology 19:166 — pediatric spine length shortens over day, disc fluid loss",
+      "Jentzsch et al. 2020, Scientific Reports — discs up to ~2cm (~1% height) daily",
+      "Zhu et al. 2015, Korean J Radiol — lumbar disc height/T2 decrease morning→evening",
+      "NASA — Spinal Ultrasound Investigation (up to 3% taller, return on Earth)",
+      "Space.com / Scientific American 2013 — up to 3%, 1.8m → ~5cm, normal after months"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "question": "아빠도 하품했다!",
+    "category": "과학·자연",
+    "media": "20261108-yawn-catch.mp4",
+    "sources": [
+      "Helt, Eigsti, Snyder & Fein 2010, Child Development 81(5):1620 — 120 children 1-6y; 0/20 age1, 1/20 age2, 7/20 age4, 8/20 age5-6 (UConn Today 2010; ScienceDaily 2010; Scientific American)",
+      "Cordoni, Favilli & Palagi 2021, Dev Psychobiol doi:10.1002/dev.22094 — contagion in preschoolers earlier than thought",
+      "Norscia et al. 2025, Human Nature doi:10.1007/s12110-025-09488-8 — toddlers 10-36 months in nursery",
+      "Norscia & Palagi 2011, PLoS ONE 6(12):e28472 — 109 adults, kin>friends>acquaintances>strangers, strangers longer latency",
+      "Provine 2005, American Scientist 93 — fetal yawning by end of first trimester; reading about yawning 30% vs 11%",
+      "Provine 1986, Ethology 72:109; Smithsonian — reading/thinking about yawns triggers yawns; function still unexplained",
+      "Duke Health 2014 (Bartholomew & Cirulli) — contagious yawning still largely unexplained",
+      "Joly-Mascheroni, Senju & Shepherd 2008, Biol Lett 4:446 — 21/29 dogs; National Geographic 2008; Romero 2013 PLOS ONE"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "question": "아빠, 손이 할머니 손 됐어!",
+    "category": "과학·자연",
+    "media": "20261116-wrinkly-fingers.mp4",
+    "sources": [
+      "Lewis & Pickering 1936 Clinical Science (PopSci·Nature News 2013 경유)",
+      "O'Riain 1973 BMJ — wrinkle test of nerve function",
+      "Wilder-Smith & Chow 2003 Muscle & Nerve — vasoconstriction",
+      "Kareklas et al. 2013 Biology Letters / Newcastle Univ. press release (12% faster wet marbles)",
+      "Haseleu et al. 2014 PLoS ONE (재현 실패)",
+      "Laytin & German 2025 J Mech Behav Biomed Mater (Science News, SN Explores — same pattern)",
+      "The Conversation/Bond Univ. Curious Kids 2019 (hands & feet only, ~3.5–5 min)",
+      "Martimiano et al. 2025 Skin Pharmacol Physiol (onset 2.1–37 min)",
+      "The Scientist 2023 — The Science Behind Pruney Fingers"
+    ],
+    "note": "9/28 보류분(단면 영상)을 손·발·팔을 같은 물 속에 나란히 두는 장면으로 다시 만듦"
+  },
+  {
+    "date": "2026-11-16",
+    "question": "아빠, 거울 속 나는 왼손 들었어!",
+    "category": "과학·자연",
+    "media": "20261116-mirror-hand.mp4",
+    "sources": [
+      "https://www.sciencefocus.com/science/why-do-mirrors-reverse-left-and-right-not-up-and-down/",
+      "https://www.wtamu.edu/~cbaird/sq/2013/01/05/why-do-mirrors-flip-left-to-right-and-not-up-to-down/",
+      "https://math.ucr.edu/home/baez/physics/General/Mirrors/mirrors.html",
+      "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors",
+      "https://phys.libretexts.org/Courses/Bowdoin_College/Phys1140%3A_Introductory_Physics_II%3A_Part_2/02%3A_Geometric_Optics_and_Image_Formation/2.02%3A_Images_Formed_by_Plane_Mirrors"
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "question": "아빠, 귤에 하얀 실 왜 있어?",
+    "category": "과학·자연",
+    "media": "20261117-tangerine-strings.mp4",
+    "sources": [
+      "https://www.pref.ehime.jp/uploaded/attachment/74172.pdf",
+      "https://irrec.ifas.ufl.edu/flcitrus/pdfs/short_course_and_workshop/maturity_and_packinghouse_procedures/Fruit_Structure_and_Composition.pdf",
+      "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20251122/should-you-remove-the-white-threads-on-tangerines-heres-what-experts-say",
+      "https://kormedi.com/2765088/",
+      "https://m.dailian.co.kr/news/view/1585722",
+      "https://www.maff.go.jp/j/pr/aff/1701/spe1_05.html",
+      "https://lady.khan.co.kr/cooking/article/202611060700001",
+      "https://organismalbio.biosci.gatech.edu/?p=6012"
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "question": "Rise and shine!",
+    "category": "appa say",
+    "media": "20261118-say-rise-and-shine.mp4",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/rise%20and%20shine",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/shine_1",
+      "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/rise_2",
+      "https://www.britannica.com/dictionary/sleepyhead",
+      "https://ilabs.uw.edu/wp-content/uploads/kuhl_2003_pnas_1532872100.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/12861072/",
+      "https://www.washington.edu/news/2003/02/20/researchers-learning-about-language-learning/"
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "question": "아빠, 달이 왜 낮에 나왔어?",
+    "category": "과학·자연",
+    "media": "20261118-daytime-moon.mp4",
+    "sources": [
+      "https://www.nasa.gov/feature/episode-19-we-asked-a-nasa-scientist-why-can-you-see-the-moon-during-the-day",
+      "https://www.livescience.com/why-moon-visible-daytime",
+      "https://www.sciencefocus.com/science/why-is-the-moon-sometimes-visible-during-the-day",
+      "https://www.nationalgeographicla.com/espacio/2023/08/por-que-la-luna-se-puede-ver-de-dia",
+      "https://science.nasa.gov/moon/moon-phases/",
+      "https://www.astronomy.com/science/why-doesnt-the-moonrise-time-change-by-the-same-amount-of-time-each-day/",
+      "https://www.kasi.re.kr/file/1764661238731_1.pdf",
+      "https://www.livescience.com/34335-see-stars-daytime.html"
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "question": "아빠, 여기서 바다 소리 나!",
+    "category": "과학·자연",
+    "media": "20261119-seashell-sound.mp4",
+    "sources": [
+      "https://www.livescience.com/33041-why-do-seashells-sound-like-the-ocean.html",
+      "https://alumni.berkeley.edu/california-magazine/july-august-2007-summer-travel-issue/glad-you-asked/",
+      "https://theconversation.com/curious-kids-why-do-seashells-sound-like-the-ocean-when-you-put-them-to-your-ear-188650",
+      "https://www.sciencefocus.com/the-human-body/why-does-the-inside-of-a-shell-sound-like-the-sea",
+      "https://www.sciencefocus.com/the-human-body/when-you-hold-a-shell-to-your-ear-what-makes-the-sea-sound/",
+      "https://askdruniverse.wsu.edu/2016/08/25/seashell/"
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "question": "Be gentle.",
+    "category": "appa say",
+    "media": "20261119-say-be-gentle.mp4",
+    "sources": [
+      "https://www.oxfordlearnersdictionaries.com/definition/english/gentle",
+      "https://www.dictionary.com/browse/gentle",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/nice",
+      "https://www.merriam-webster.com/dictionary/nice%20and",
+      "https://health.clevelandclinic.org/how-to-prepare-toddler-for-new-baby",
+      "https://www.zerotothree.org/resource/when-is-he-going-back-in-your-belly-how-to-help-older-siblings-adjust-to-the-new-baby/",
+      "https://www.texashealth.org/baby-care/Toddler/a-soft-touch",
+      "https://www.irishtimes.com/health/your-family/2026/06/01/my-toddler-constantly-touches-her-baby-sisters-head-sometimes-roughly/"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "question": "아빠, 배에서 꼬르륵 했어!",
+    "category": "과학·자연",
+    "media": "20261120-tummy-rumble.mp4",
+    "note": "소재 6(초록 콧물)은 백혈구를 그려야 해서 영상 기준에 안 맞아 건너뜀",
+    "sources": [
+      "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
+      "https://www.livescience.com/health/food-diet/why-do-our-stomachs-growl",
+      "https://askdruniverse.wsu.edu/2025/10/16/tummy-rumble-im-hungry/",
+      "https://www.mentalfloss.com/science/biology/why-does-my-stomach-rumble-when-im-hungry",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137267",
+      "https://www.frontiersin.org/articles/10.3389/fphar.2010.00145/pdf",
+      "https://www.health.harvard.edu/blog/stomachs-growl-noses-run-and-yawning-is-contagious-ever-wonder-why-202307192955",
+      "https://www.merriam-webster.com/dictionary/borborygmus"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "question": "Buckle up.",
+    "category": "appa say",
+    "media": "20261120-say-buckle-up.mp4",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/buckle%20up",
+      "https://www.dictionary.com/browse/buckle-up",
+      "https://www.vocabulary.com/dictionary/buckle%20up",
+      "https://news.mit.edu/2018/conversation-boost-childrens-brain-response-language-0214",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5945324",
+      "https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats"
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "question": "아빠, 나 멈췄는데 세상이 빙글빙글 돌아!",
+    "category": "과학·자연",
+    "media": "20261121-spin-dizzy.mp4",
+    "note": "소재 목록 바닥남(6번 초록 콧물은 11/20에 영상 기준으로 건너뜀) → 네 관문으로 직접 고름",
+    "sources": [
+      "https://www.imperial.ac.uk/news/130786/ballet-dancers-brains-adapt-stop-them/",
+      "https://www.sciencedaily.com/releases/2013/09/130926204725.htm",
+      "https://www.livescience.com/33828-spinning-dizzy.html",
+      "https://www.popsci.com/why-do-i-feel-dizzy-after-spinning",
+      "https://www.livescience.com/61795-ice-skating-brain-spin-dizzy.html",
+      "https://openbooks.lib.msu.edu/introneuroscience1/chapter/vestibular-system/",
+      "https://www.faasafety.gov/files/notices/2014/Dec/SA17_Spatial_Disorientation.pdf",
+      "https://teachmeanatomy.info/head/organs/ear/inner-ear/",
+      "https://www.kenhub.com/en/library/anatomy/inner-ear"
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "question": "Let's clean up.",
+    "category": "appa say",
+    "media": "20261121-say-lets-clean-up.mp4",
+    "sources": [
+      "https://www.oxfordlearnersdictionaries.com/definition/english/clean-up",
+      "https://www.oxfordlearnersdictionaries.com/definition/american_english/clean-up_2",
+      "https://www.merriam-webster.com/dictionary/cleanup",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/tidy_2",
+      "https://www.oxfordlearnersdictionaries.com/us/definition/english/tidy_1",
+      "https://developingchild.harvard.edu/wp-content/uploads/2024/10/HCDC_ServeReturn_for_Parents_Caregivers_2019.pdf",
+      "https://www.gse.harvard.edu/ideas/usable-knowledge/17/11/how-caregivers-can-boost-young-brains"
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "question": "아빠, 코 막으니까 딸기 맛이 없어졌어!",
+    "category": "과학·자연",
+    "media": "20261123-nose-pinch-flavor.mp4",
+    "sources": [
+      "https://www.nidcd.nih.gov/health/taste-disorders",
+      "https://www.nidcd.nih.gov/health/smell-disorders",
+      "https://www.scientificamerican.com/article/bring-science-home-jelly-bean-taste-smell/",
+      "https://fi.edu/en/jelly-bean-taste-test",
+      "https://news.cuanschutz.edu/news-stories/unlocking-the-science-of-taste",
+      "https://www.amnh.org/explore/ology/brain/taste-a-smell-test2/what-to-do",
+      "https://news.yale.edu/2015/11/09/yale-team-charts-flavor-s-favored-flow",
+      "https://www.ncbi.nlm.nih.gov/books/NBK10896/",
+      "https://goaskalice.columbia.edu/answered-questions/why-cant-i-taste-when-i-have-cold"
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "question": "Bath time!",
+    "category": "appa say",
+    "media": "20261123-say-bath-time.mp4",
+    "sources": [
+      "https://www.oxfordlearnersdictionaries.com/us/definition/english/bath_1",
+      "https://www.larousse.fr/dictionnaires/anglais-francais/bathtime/990863",
+      "https://www.britannica.com/dictionary/bath",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/nice",
+      "https://www.merriam-webster.com/dictionary/nice%20and",
+      "https://www.nhs.uk/start-for-life/baby/learning-to-talk/learning-to-talk-0-to-6-months/",
+      "https://extension.missouri.edu/publications/gh6136",
+      "https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/"
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "question": "아빠, 내 코 한쪽만 숨 쉬어!",
+    "category": "과학·자연",
+    "media": "20261124-one-nostril.mp4",
+    "note": "소재 목록 바닥남(1~11 모두 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름. 3~6세는 비주기가 덜 규칙적이라는 연구가 있어 아이 장면은 옆으로 누운 자세 효과로 설명",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5053491",
+      "https://pubmed.ncbi.nlm.nih.gov/609283/",
+      "https://health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril",
+      "https://www.livescience.com/breathing-nose-sides",
+      "https://www.henryford.com/blog/2026/06/why-your-nose-is-stuffy-at-night",
+      "https://utmb.edu/mdnews/podcast/episode/little-known-nose-facts",
+      "https://www.snuh.org/health/nMedInfo/nView.do?medid=BB000163",
+      "https://www.sciencefocus.com/the-human-body/why-does-only-one-nostril-get-blocked-when-youre-sick/",
+      "https://pubmed.ncbi.nlm.nih.gov/1481656/",
+      "https://scilit.com/publications/40d14bc0a17c958c2092e204bf3d63c7",
+      "https://scielo.br/j/rsbf/a/t9qfQwwpkXKQmCddFJJjfcb/abstract/?lang=en"
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "question": "Let's bundle up.",
+    "category": "appa say",
+    "media": "20261124-say-bundle-up.mp4",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/bundle%20up",
+      "https://britannica.com/dictionary/eb/word-of-the-day/2019/02/11",
+      "https://www.dictionary.com/browse/bundle-up",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/bundle_1",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/zip-up",
+      "https://www.teachingenglish.org.uk/article/multi-word-verbs-learner-problems"
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "question": "Just a minute.",
+    "category": "appa say",
+    "media": "20261125-say-just-a-minute.mp4",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/just%20a%20minute",
+      "https://www.merriam-webster.com/dictionary/wait/just%20a%20minute",
+      "https://www.dictionary.com/browse/just-a-minute",
+      "https://www.ldoceonline.com/dictionary/wait-a-minute-second-moment-etc",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/minute1_1",
+      "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/minute1_1"
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "question": "아빠, 벌써 깜깜해! 해님 벌써 자러 갔어?",
+    "category": "과학·자연",
+    "media": "20261125-early-sunset.mp4",
+    "sources": [
+      "https://aa.usno.navy.mil/faq/rs_solstices",
+      "https://www.scientificamerican.com/article/the-winter-solstice-has-a-surprising-secret/",
+      "https://www.timeanddate.com/astronomy/earliest-sunset.html",
+      "https://www.segye.com/newsView/20161124003095",
+      "https://m.seoul.co.kr/news/2023/12/18/20231218500117",
+      "https://www.bom.gov.au/news-and-media/solstices-equinoxes-and-the-seasons"
+    ],
+    "note": "소재 목록 바닥남 → 네 관문으로 직접 고름(가장 일찍 해 지는 날은 동지가 아니라 12월 초). 서울 시각은 NOAA 계산식으로 확인"
+  },
+  {
+    "date": "2026-11-26",
+    "question": "아빠, 분홍 비누가 하얀 거품 됐어!",
+    "category": "과학·자연",
+    "media": "20261126-white-foam.mp4",
+    "sources": [
+      "https://howeverythingworks.org/?p=1690",
+      "https://olhardigital.com.br/2024/02/25/ciencia-e-espaco/por-que-a-espuma-e-branca/",
+      "https://archive.imascientist.org.uk/chlorinem11-zone/question/why-is-it-that-no-matter-what-color-bubble-bath-you-use-the-bubbles-are-always-white.html",
+      "https://livescience.com/why-is-snow-white.html",
+      "https://www.popsci.com/science/why-snow-is-white/",
+      "https://www.uu.edu/blog/2001/why-is-water-clear-but-when-it-freezes-it-is-often-white-as-in-snow/",
+      "https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html",
+      "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/why-are-clouds-white",
+      "https://www.scientificamerican.com/article/why-do-clouds-turn-gray-b/"
+    ],
+    "note": "소재 목록 바닥남 → 네 관문으로 직접 고름. 거울 김 서림 낙서 소재는 출처 두 곳이 엇갈려 건너뜀"
+  },
+  {
+    "date": "2026-11-26",
+    "question": "Open wide.",
+    "category": "appa say",
+    "media": "20261126-say-open-wide.mp4",
+    "sources": [
+      "https://learnersdictionary.com/definition/open",
+      "https://www.merriam-webster.com/dictionary/open",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/open_2",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/wide_2",
+      "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/toothbrushing-tips-for-young-children.aspx",
+      "https://dental.sa.gov.au/advice/spit-dont-rinse-kids"
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "question": "아빠, 철봉 냄새가 내 손에 묻었어!",
+    "category": "과학·자연",
+    "media": "20261127-metal-smell.mp4",
+    "sources": [
+      "https://www.nature.com/news/2006/061023/full/news061023-7.html",
+      "https://news.vt.edu/articles/2006/11/2006-611.html",
+      "https://www.sciencedaily.com/releases/2006/10/061018150716.htm",
+      "https://chemistryworld.com/news/the-smell-of-filthy-lucre/3003980.article",
+      "https://www.ufz.de/index.php?en=35733",
+      "https://application.wiley-vch.de/contents/jc_2002/2006/z602100_s.pdf"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름. 검증 지적 반영: 장갑 끼고 매달리기→문지르기, 벗겨진 칠 피하기"
+  },
+  {
+    "date": "2026-11-27",
+    "question": "Let's burp you.",
+    "category": "appa say",
+    "media": "20261127-say-lets-burp-you.mp4",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/burp",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/burp_1",
+      "https://learnersdictionary.com/definition/burp",
+      "https://kidshealth.org/en/parents/burping.html",
+      "https://www.unicef.org/parenting/child-care/how-to-burp-baby",
+      "https://www.cdc.gov/act-early/milestones/4-months.html",
+      "https://kidshealth.org/en/parents/c47m.html"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "question": "아빠, 도토리가 두 개 됐어!",
+    "category": "과학·자연",
+    "media": "20261128-crossed-fingers.mp4",
+    "sources": [
+      "https://www.illusionsindex.org/i/aristotle-s-illusion",
+      "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095423799",
+      "https://academic.oup.com/brain/article/136/3/782/319487",
+      "https://www.popsci.com/story/science/head-trip-aristotle-illusion/",
+      "https://isle.hanover.edu/isle2/Ch14Touch/Ch14Aristotle.html",
+      "https://classics.mit.edu/Aristotle/dreams.html",
+      "https://www.scientificamerican.com/article/touching-illusions-2008-05/",
+      "https://iris.unito.it/handle/2318/31446"
+    ],
+    "note": "소재 목록 바닥남 → 네 관문으로 직접 고름(아리스토텔레스 착각). 검증 지적 반영: 단정 완화, 이름 유래 인과 수정, 주운 도토리 씻기·동생 질식 주의 보강"
+  },
+  {
+    "date": "2026-11-28",
+    "question": "Hold my hand.",
+    "category": "appa say",
+    "media": "20261128-say-hold-my-hand.mp4",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/hold%20hands",
+      "https://learnersdictionary.com/definition/hand",
+      "https://www.oxfordlearnersdictionaries.com/us/definition/english/way_1",
+      "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/pedestrian-safety-tips-for-families.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/pages/newborn-reflexes.aspx",
+      "https://www.nationwidechildrens.org/conditions/health-library/newborn-reflexes",
+      "https://my.clevelandclinic.org/health/articles/23265-newborn-reflexes",
+      "https://medlineplus.gov/ency/article/003292.htm"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "question": "아빠, 깜깜했는데 이제 곰돌이가 보여!",
+    "category": "과학·자연",
+    "media": "20261130-dark-eyes.mp4",
+    "sources": [
+      "https://www.scientificamerican.com/article/experts-eyes-adjust-to-darkness/",
+      "https://pressbooks.cuny.edu/sensationandperception/chapter/dark-adaptation/",
+      "https://open.lib.umn.edu/sensationandperception/chapter/light-transduction-draft/",
+      "https://epsych.msstate.edu/biological/eye/about/19.html",
+      "https://www.cns.nyu.edu/~david/courses/perception/demos/demo-adaptation.html",
+      "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/12_afh_ch11.pdf",
+      "https://www.mentalfloss.com/science/body/why-did-pirates-wear-eye-patches",
+      "https://www.iflscience.com/you-probably-believe-the-myth-about-why-pirates-wore-eye-patches-70246",
+      "https://www.childrensmuseum.org/stories/why-pirates-wear-eye-patch",
+      "https://nps.gov/articles/dark-adaptation-of-the-human-eye-and-the-value-of-red-flashlights.htm"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(어둠 적응은 눈마다 따로). 검증 지적 반영: '다 맞춰짐'→'거의 다', 불 켜면 '처음부터'→'꽤 다시', 가린 눈은 '먼저 깨어나기 시작', 수면안대·손 오목하게 덮기"
+  },
+  {
+    "date": "2026-11-30",
+    "question": "Wash your hands first.",
+    "category": "appa say",
+    "media": "20261130-say-wash-your-hands-first.mp4",
+    "sources": [
+      "https://www.oxfordlearnersdictionaries.com/us/definition/english/wash-up",
+      "https://www.merriam-webster.com/dictionary/wash%20up",
+      "https://www.dictionary.com/browse/wash-up",
+      "https://blogs.cdc.gov/publichealthmatters/?p=11847",
+      "https://cdc.gov/digital-social-media-tools/cdctv/fight-germs-wash-hands/fight-germs-wash-hands-transcript.html",
+      "https://hopkinsmedicine.org/health/wellness-and-prevention/new-parents-and-newborns-are-visitors-ok",
+      "https://www.wakemed.org/pregnancy-protecting-your-baby-from-germs"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "question": "아빠, 숟가락 속에 내가 거꾸로 있어!",
+    "category": "과학·자연",
+    "media": "20261201-spoon-flip.mp4",
+    "sources": [
+      "https://www.scientificamerican.com/article/distorted-images/",
+      "https://nightsky.jpl.nasa.gov/documents/839/TTKMirrors.pdf",
+      "https://www.sciencefocus.com/science/why-is-your-reflection-upside-down-in-a-spoon/",
+      "https://www.ipm.org/show/amomentofscience/2022-12-07/reflections-in-a-spoon",
+      "https://van.physics.illinois.edu/ask/listing/17466",
+      "https://www.skyatnightmagazine.com/advice/why-does-telescope-show-everything-upside-down",
+      "https://www.sciencebuddies.org/stem-activities/curved-mirrors"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(숟가락 안쪽은 위아래+좌우). 검증 지적 반영: 초점 '한 점'→'초점 근처에서 엇갈리게', '거울과 달리' 명시, 흔들기는 차가 멈췄을 때나 집에서"
+  },
+  {
+    "date": "2026-12-01",
+    "question": "All done?",
+    "category": "appa say",
+    "media": "20261201-say-all-done.mp4",
+    "sources": [
+      "https://www.oxfordlearnersdictionaries.com/definition/english/done",
+      "https://www.merriam-webster.com/dictionary/done",
+      "https://www.dictionary.com/browse/done",
+      "https://www.cambridge.org/core/product/10B3EE0531F60826E6315380E02B222E",
+      "https://bsos.umd.edu/featured-content/repeating-words-infants-boosts-language-development",
+      "https://www.zerotothree.org/resource/it-takes-two-the-roots-of-language-learning/"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "question": "아빠, 그네 줄 완전 얼음이야! 근데 나무 의자는 안 차가워!",
+    "category": "과학·자연",
+    "media": "20261202-cold-swing.mp4",
+    "sources": [
+      "https://van.physics.illinois.edu/ask/listing/1829",
+      "https://van.physics.illinois.edu/ask/listing/44029",
+      "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html",
+      "https://www.iflscience.com/why-does-metal-feel-colder-than-wood-even-when-its-actually-the-same-temperature-76819",
+      "https://aps.org/learning-resources/getting-warmer-colder",
+      "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/52.10.html",
+      "https://www.nuffieldfoundation.org/sites/default/files/files/Melting%20ice%20-%20merged%20PDF.pdf",
+      "https://lifespan.org/centers-services/rhode-island-burn-center/burn-safety-playground",
+      "https://www.livescience.com/32237-will-your-tongue-really-stick-to-a-frozen-flagpole.html"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(쇠와 나무는 온도가 거의 같고 손의 따뜻함이 빠져나가는 속도 차이). 검증 지적 반영: '똑같다'→'거의 똑같다', '못 잰다'→'그대로 못 잰다', 얼음 실험 재료를 알루미늄 팬·두꺼운 냄비로, 여름엔 어른이 먼저 손등으로 확인"
+  },
+  {
+    "date": "2026-12-02",
+    "question": "Night night.",
+    "category": "appa say",
+    "media": "20261202-say-night-night.mp4",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/night%20night",
+      "https://www.dictionary.com/browse/night-night",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/tight_2",
+      "https://www.merriam-webster.com/dictionary/sleep%20tight",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/sleep_1",
+      "https://opentextbooks.rug.nl/americanenglishphonetics2/chapter/9-3-1-distribution-of-glottally-reinforced-and-glottaled-stops/"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "question": "아빠, 귤이 둥둥 떠! 근데 껍질 깐 건 가라앉았어!",
+    "category": "과학·자연",
+    "media": "20261203-tangerine-float.mp4",
+    "sources": [
+      "https://blog.doublehelix.csiro.au/orange-life-jacket",
+      "https://www.chem.ox.ac.uk/files/floatandsinkpdf",
+      "https://www.cbsnews.com/pittsburgh/news/hey-ray-explaining-the-archimedes-principle",
+      "https://propagatelearning.rbge.ac.uk/pluginfile.php/82719/mod_label/intro/Investigating%20Buoyancy.pdf",
+      "https://archive.imascientist.org.uk/cobaltj11-zone/question/why-is-it-that-when-a-orange-peel-is-on-the-orange-it-floats-and-when-it-is-off-it-sinks.html",
+      "https://irrec.ifas.ufl.edu/flcitrus/pdfs/short_course_and_workshop/maturity_and_packinghouse_procedures/Fruit_Structure_and_Composition.pdf",
+      "https://irrec.ifas.ufl.edu/flcitrus/pdfs/short_course_and_workshop/citrus_flowering_97/Petracek-Peel_Morphology_and_Fruit_Blemishes.pdf",
+      "https://pubs.rsc.org/en/content/articlehtml/2024/sm/d3sm01511d",
+      "https://orangebook.tetrapak.com/chapter/orange-juice-quality-and-categories",
+      "https://encyclopedia.com/manufacturing/news-wires-white-papers-and-books/life-vest",
+      "https://adventure.howstuffworks.com/outdoor-activities/water-sports/life-jacket2.htm"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(껍질 벗기면 더 가벼운데 가라앉음, 껍질=구명조끼). 검증 지적 반영: 공인 출처는 오렌지 기준이라 귤은 '대개·경우가 많아요'로 완화, CBS는 피츠버그 지역 방송 오렌지 하나로 명시, 공기는 '특히 하얀 부분', 구명조끼는 '스펀지'→'폭신한 판'(물 안 들어감)"
+  },
+  {
+    "date": "2026-12-03",
+    "question": "Your turn.",
+    "category": "appa say",
+    "media": "20261203-say-your-turn.mp4",
+    "sources": [
+      "https://www.oxfordlearnersdictionaries.com/definition/english/turn_2",
+      "https://www.merriam-webster.com/dictionary/turn",
+      "https://www.merriam-webster.com/dictionary/wait%20one's%20turn",
+      "https://news.mit.edu/2018/conversation-boost-childrens-brain-response-language-0214",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5945324",
+      "https://developingchild.harvard.edu/resources/podcasts/the-brain-architects-podcast-serve-and-return-supporting-the-foundation",
+      "https://khpi.kidshealth.org/en/parent/1735.html",
+      "https://babylab.cornell.edu/2024/08/06/keeping-the-protoconversation-going-our-new-vocal-turn-taking-papers-highlight-the-benefits-of-responding-to-babbling"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "question": "아빠! 하~ 하면 따뜻한데 후~ 하면 차가워!",
+    "category": "과학·자연",
+    "media": "20261204-warm-cool-breath.mp4",
+    "sources": [
+      "https://www.sciencefocus.com/science/why-does-blowing-hard-on-our-hands-cool-them-but-just-breathing-on-them-warm-them",
+      "https://www.cbsnews.com/pittsburgh/news/hot-and-cold-breath-hey-ray",
+      "https://van.physics.illinois.edu/ask/listing/787",
+      "https://engines.egr.uh.edu/episode/1796",
+      "https://www.physics.usyd.edu.au/super/physics_tut/activities/Thermal_Physics/Blowing.pdf",
+      "https://www.sciencetimes.com/articles/62327/20260806/why-does-blowing-air-fast-feel-cool-while-huffing-air-slowly-feels-warm.htm",
+      "https://www.nsta.org/science-and-children/science-and-children-january-2020/q-why-can-i-see-my-breath-cold-days",
+      "https://www.mentalfloss.com/science/weather/why-you-can-see-your-breath",
+      "https://van.physics.illinois.edu/ask/listing/738"
+    ],
+    "note": "6번 초록 콧물은 지난 회차와 같이 영상 기준(백혈구를 그려야 함)으로 건너뜀, 목록 바닥남 → 네 관문으로 직접 고름(입김 온도는 거의 같고 후~는 주변 찬 공기를 끌고 옴). 검증 지적 반영: '훨씬 찬·잔뜩'→'찬·많이', '똑같이'→'거의 똑같이', 구름 '같은 거'→'비슷', 여름 입김 '추운 날에만'→'주로', 팽창 냉각은 설명이 갈려 완화 표현 유지, 국 식히기·장갑 안전 문구 추가"
+  },
+  {
+    "date": "2026-12-04",
+    "question": "Look, it's snowing!",
+    "category": "appa say",
+    "media": "20261204-say-its-snowing.mp4",
+    "sources": [
+      "https://learnersdictionary.com/definition/snow",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/snow_2",
+      "https://www.merriam-webster.com/dictionary/snow",
+      "https://www.dictionary.com/browse/snow"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "question": "아빠, 저 별은 반짝반짝 안 해!",
+    "category": "과학·자연",
+    "media": "20261205-planet-no-twinkle.mp4",
+    "sources": [
+      "https://britannica.com/science/Why-Do-Stars-Twinkle",
+      "https://www.scientificamerican.com/article/why-do-stars-twinkle/",
+      "https://earthsky.org/astronomy-essentials/why-dont-planets-twinkle-as-stars-do/",
+      "https://www.hko.gov.hk/en/education/earth-science/optical-phenomena/00356-why-do-stars-twinkle.html",
+      "https://news.wisc.edu/curiosities-why-do-stars-appear-to-twinkle-in-the-night-sky",
+      "https://www.esa.int/ESA_Multimedia/Videos/2022/09/Starstruck",
+      "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-november-27-to-december-4-2026/",
+      "https://www.cambridge.org/turnleft/pages/the_planets/jupiter_and_saturn_2026",
+      "https://www.skyatnightmagazine.com/news/stargazing-december-2026",
+      "https://astro.kasi.re.kr/kor/life/pageView/7?mm=12&yyyy=2026"
+    ],
+    "note": "소재 목록 바닥남 → 네 관문으로 직접 고름. 김 서린 창문 손가락 글씨는 원리 출처 2곳 확인 안 돼 건너뜀. 검증 지적 반영: '흐린 별'→'밝은 별', '토성 하나'→'초저녁엔 토성 하나뿐', 행성은 '맨눈엔 점 같아도 사실은 작은 동그라미', 우주비행사 문장을 ESA 인용 쪽으로, 찻길 안전·욕실 불 문구 추가"
+  },
+  {
+    "date": "2026-12-05",
+    "question": "Careful, it's hot.",
+    "category": "appa say",
+    "media": "20261205-say-careful-its-hot.mp4",
+    "sources": [
+      "https://dictionary.cambridge.org/dictionary/english/careful",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/careful",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/hot_1",
+      "https://dictionary.cambridge.org/dictionary/english/hot",
+      "https://www.merriam-webster.com/dictionary/hot",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/cool_2",
+      "https://dictionary.cambridge.org/dictionary/english/cool",
+      "https://www.merriam-webster.com/dictionary/blow",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/blow_1"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "question": "아빠, 물이 빙글빙글 돌면서 구멍으로 들어가!",
+    "category": "과학·자연",
+    "media": "20261207-bath-swirl.mp4",
+    "sources": [
+      "https://www.scientificamerican.com/article/can-somebody-finally-sett/",
+      "https://www.livescience.com/physics-mathematics/does-water-drain-in-different-directions-in-the-northern-and-southern-hemispheres",
+      "https://theconversation.com/does-the-direction-water-rotates-down-the-drain-depend-on-which-hemisphere-youre-in-debunking-the-coriolis-effect-in-your-sink-208761",
+      "https://www.technologyreview.com/2012/10/24/183079/",
+      "https://www.nature.com/articles/1961080b0",
+      "https://www.irishtimes.com/news/the-clockwise-antipodean-twirl-of-coriolis-1.250899",
+      "https://www.gi.alaska.edu/alaska-science-forum/bathtub-vortex-0",
+      "https://www.nsta.org/journals/science-and-children/science-and-children-february-2019/why-does-water-swirl-when-it-goes",
+      "https://www.sbs.com.au/news/article/northern-hemisphere-or-southern-the-toilets-drain-the-same/g3dsvyw05",
+      "https://www.kma.go.kr/download_01/typhoon/typwhitebook_2025.pdf",
+      "https://www.bom.gov.au/resources/learn-and-explore/tropical-cyclone-knowledge-centre/what-is-a-tropical-cyclone"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(욕조 소용돌이는 북반구 방향이 아니라 남은 흐름·저은 쪽). 검증 지적 반영: 북쪽→북반구, 남은 흐름 '하루 넘게 남음'→'다 사라지려면 하루 넘게 걸리기도', MIT 통 지름·20분 추가, 호주는 '몇 년 뒤', 아이 말 '돌고 있어'→'움직이고 있어', 반전 둘째 문장을 '같은 세면대도 날마다 다른 쪽', 물 빠지는 동안 곁에 있기"
+  },
+  {
+    "date": "2026-12-07",
+    "question": "Way to go!",
+    "category": "appa say",
+    "media": "20261207-say-way-to-go.mp4",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/way%20to%20go",
+      "https://www.dictionary.com/browse/way-to-go",
+      "https://greensdictofslang.com/entry/awsh42q",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/break_2",
+      "https://www.merriam-webster.com/dictionary/take%20a%20break",
+      "https://kidshealth.org/en/parents/tummy-time.html",
+      "https://www.aboutkidshealth.ca/tummytime",
+      "https://www.cdc.gov/act-early/milestones-in-action/4-months.html",
+      "https://www.healthychildren.org/english/ages-stages/baby/pages/Developmental-Milestones-3-Months.aspx"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "question": "Arms up!",
+    "category": "appa say",
+    "media": "20261208-say-arms-up.mp4",
+    "sources": [
+      "https://www.oxfordlearnersdictionaries.com/definition/english/up_1",
+      "https://dictionary.cambridge.org/dictionary/english/up",
+      "https://www.merriam-webster.com/dictionary/hooray",
+      "https://dictionary.cambridge.org/dictionary/english/hooray",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/dressed",
+      "https://dictionary.cambridge.org/dictionary/english/dressed",
+      "https://www.merriam-webster.com/dictionary/peekaboo",
+      "https://raisingchildren.net.au/newborns/videos/how-to-dress-a-newborn",
+      "https://www.asha.org/public/speech/development/Parent-Stim-Activities/",
+      "https://www.education.sa.gov.au/parents-and-families/curriculum-and-learning/early-years/learning-with-your-child-greatstart/getting-ready/dressing-your-baby"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "question": "아빠, 어제 그린 하트가 거울에 또 나왔어!",
+    "category": "과학·자연",
+    "media": "20261208-mirror-heart.mp4",
+    "sources": [
+      "https://www.nature.com/articles/086416d0",
+      "https://www.nature.com/articles/086516a0",
+      "https://www.nature.com/articles/090619c0",
+      "https://www.nature.com/articles/086585c0",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6562358",
+      "https://gizmodo.com/the-science-of-leaving-ominous-messages-on-bathroom-mir-5677085",
+      "https://www.thenakedscientists.com/articles/questions/why-does-soap-stop-mirrors-fogging",
+      "https://www.mcgill.ca/oss/node/1820",
+      "https://askdruniverse.wsu.edu/2021/02/26/mirrors-fog-breathe/",
+      "https://www.ojp.gov/pdffiles1/nij/225327.pdf"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(김 서린 거울의 숨은 그림, breath figures). 검증 지적 반영: '기름 자국으로 그대로'→'흔적으로 숨어', 원인은 '기름이 묻거나 때가 닦여 표면이 달라짐', '씻어도 기름'→'땀과 기름기', 1911 Giltay 편지를 반전 근거로, 용어는 '불렸어요', 손바닥 도장 활동은 두 번째 출처 부족으로 뺌"
+  },
+  {
+    "date": "2026-12-09",
+    "question": "아빠, 장갑 안에 난로 들었어? 엄청 따뜻해!",
+    "category": "과학·자연",
+    "media": "20261209-mitten-warm.mp4",
+    "sources": [
+      "https://beyondpenguins.ehe.osu.edu/?p=2919",
+      "https://www.nsta.org/lesson-plan/mitten-problem",
+      "https://www.nsta.org/resources/formative-assessment-probes-mitten-problem",
+      "https://ascd.org/el/articles/what-do-kids-know-and-misunderstand-about-science",
+      "https://www.scientificamerican.com/article/stay-warm-with-thermal-insulation/",
+      "https://www.scientificamerican.com/article/how-do-arctic-animals-stay-warm/",
+      "https://www.questacon.edu.au/learn-and-play/activities/keep-your-cool",
+      "https://www.questacon.edu.au/learn-and-play/activities/ice-insulation",
+      "https://van.physics.illinois.edu/ask/listing/1610",
+      "https://www.tes.com/news/snowman-science",
+      "https://www.tes.com/news/iceman-cometh",
+      "https://www.tes.com/magazine/archive/ice-n-easy-experiment",
+      "https://scientificamerican.com/article/build-a-cooler/"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(장갑은 열을 안 만들고 붙잡아 둠, 장갑 씌운 얼음이 더 늦게 녹음). 검증 지적 반영: 반전 순서를 얼음 먼저로, '따뜻한 공기'→'열', '미국 과학 수업'→'과학 선생님들이 쓰는 문항', 영국 학교 일화는 출처 하나라 일반화, 활동 '같은 크기 얼음·대개·입에 넣지 않게', 장갑 두 겹 '너무 꽉 끼면 오히려 차가워질 수 있어'"
+  },
+  {
+    "date": "2026-12-09",
+    "question": "Can you find the milk?",
+    "category": "appa say",
+    "media": "20261209-say-find-the-milk.mp4",
+    "sources": [
+      "https://repository.bilkent.edu.tr/items/59c5454a-743e-407e-8fa0-7ef05d9705bb/full",
+      "https://www.npr.org/sections/ed/2016/10/03/494931608/how-to-spark-learning-everywhere-kids-go-starting-with-the-grocery-store",
+      "https://growingupnyc.cityofnewyork.us/brainbuilding/cart-vision/",
+      "https://www.slq.qld.gov.au/blog/language-boosting-supermarket",
+      "https://www.merriam-webster.com/simple/find",
+      "https://www.britannica.com/dictionary/find",
+      "https://www.merriam-webster.com/dictionary/look%20for",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/shopping-cart",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/trolley",
+      "https://www.merriam-webster.com/dictionary/trolley",
+      "https://opentextbooks.rug.nl/americanenglishphonetics2/chapter/12-3-1-approximants-l/",
+      "https://www.teachingenglish.org.uk/professional-development/teachers/teaching-knowledge-database/t-w/weak-forms"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "question": "아빠, 내 손에 불 켜졌어! 빨개!",
+    "category": "과학·자연",
+    "media": "20261210-hand-glow.mp4",
+    "sources": [
+      "https://howeverythingworks.org/?p=1272",
+      "https://science.ca/scientists/viewactivity.php?aID=10",
+      "https://www.livescience.com/62724-blood-in-your-veins-not-blue.html",
+      "https://www.bu.edu/articles/2024/using-light-to-monitor-blood-pressure-and-track-cancer-treatment",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4482362",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5653719",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5476943/",
+      "https://magazine.medlineplus.gov/article/getting-an-accurate-read-on-pulse-oximeters",
+      "https://www.ncbi.nlm.nih.gov/books/NBK470348/",
+      "https://www.nist.gov/node/1880866",
+      "https://www.health.mn.gov/people/newbornscreening/materials/pulseoxdosdonts.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3085071"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(손전등 빛 중 빨간 빛이 가장 많이 손을 빠져나옴, 맥박산소측정기도 같은 원리). 검증 지적 반영: '거의 빨간 빛뿐'→'대부분', 반전 둘째 문장을 병원 손가락 집게로, mm 숫자 삭제('몇 배 깊이'), 셀로판지 결과 완화, 얇은 곳 밝기 문장은 배경에서 뺌, 귓불 비출 때 눈 주의"
+  },
+  {
+    "date": "2026-12-10",
+    "question": "Let's change your diaper.",
+    "category": "appa say",
+    "media": "20261210-say-change-your-diaper.mp4",
+    "sources": [
+      "https://www.oxfordlearnersdictionaries.com/definition/english/diaper",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/nappy",
+      "https://www.dictionary.com/browse/diaper",
+      "https://merriam-webster.com/dictionary/diaper",
+      "https://www.merriam-webster.com/dictionary/change%20a%20baby",
+      "https://www.merriam-webster.com/dictionary/nice%20and",
+      "https://www.dictionary.com/browse/nice?s=t",
+      "https://www.merriam-webster.com/dictionary/upsy-daisy",
+      "https://www.dictionary.com/browse/upsy-daisy",
+      "https://headstart.gov/publication/early-social-interactions-build-connections-brain",
+      "https://www.nhs.uk/start-for-life/baby/baby-basics/caring-for-your-baby/changing-a-nappy",
+      "https://ladb.uga.edu/activity/baby-talk",
+      "https://fipp.ncdhhs.gov/wp-content/uploads/First-Pages-Diaper-Changes-Accessible-English-Plain-Text.pdf"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "question": "아빠, 한쪽 눈 감으니까 손가락이 점프했어!",
+    "category": "과학·자연",
+    "media": "20261211-finger-jump.mp4",
+    "sources": [
+      "https://ibl.kb.nl/article/0000000120738/1/1/4",
+      "https://my.clevelandclinic.org/health/articles/dominant-eye",
+      "https://www.allaboutvision.com/eye-care/eye-tests/dominant-eye-test/",
+      "https://aao.org/eye-health/anatomy/eye-dominance",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9676015/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2912965",
+      "https://pressbooks.cuny.edu/sensationandperception/chapter/binocular-disparity/",
+      "https://www.scientificamerican.com/article/exploring-the-depths-of-vision/",
+      "https://aao.org/museum-eye-openers/experiment-different-views",
+      "https://letstalkscience.ca/volunteer-hands-on-activities/hole-in-hand-and-other-eye-related-tricks",
+      "https://www.sciencebuddies.org/teacher-resources/lesson-plans/two-eyes-are-better-than-one"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(가리킬 때 손가락은 주로 쓰는 눈 기준, 열에 예닐곱 오른눈, 오른손잡이 넷에 하나~셋에 하나 왼눈: Cleveland Clinic 1999 자료 약 24%, Bourassa 1996 34%). 검증 지적 반영: '한쪽 눈으로만'→'한쪽 눈 기준으로', 검지 맞대기→연필 끝 맞대기+주의, 배경 2문단 '두 눈 뜨고 볼 때 자리에', '~대요' 반복 줄임, 아빠 대장 눈은 '해 보니까'. 영상: 검지 세운 손이 가운데 손가락처럼 보이지 않게 접힌 손가락·엄지 그림"
+  },
+  {
+    "date": "2026-12-11",
+    "question": "Here we go!",
+    "category": "appa say",
+    "media": "20261211-say-here-we-go.mp4",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/here%20we%20go",
+      "https://www.ldoceonline.com/dictionary/here-we-go",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/here-we-go",
+      "https://www.vocabulary.com/dictionary/hold%20tight",
+      "https://www.dictionary.com/browse/hold-on",
+      "https://myhealth.alberta.ca/speech-language-hearing/child-speech-and-language/for-babies-and-toddlers/learning-together-babies-toddlers",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8048438",
+      "https://developingchild.harvard.edu/key-concept/serve-and-return/"
+    ],
+    "note": "놀이터 그네 장면(지난 7편: 기저귀·마트·옷입기·칭찬·뜨거움·눈·차례와 겹치지 않음). 검증 지적 반영: 유모차를 그네가 닿지 않는 곳에(안전), 보건 안내 출처를 앨버타주로 명시, 발음 억양 '끝은 살짝 내림', 겨울이라 '볕 좋은 낮'. 영상: 그네 줄·아이를 한 몸으로 회전시켜 팔다리 늘어남 방지."
+  },
+  {
+    "date": "2026-12-12",
+    "question": "Shh, the baby's sleeping.",
+    "category": "appa say",
+    "media": "20261212-say-shh-baby-sleeping.mp4",
+    "sources": [
+      "https://www.britannica.com/dictionary/sh",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/shh",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/shush",
+      "https://www.dictionary.com/browse/shush",
+      "https://www.merriam-webster.com/dictionary/inside%20voice",
+      "https://www.dictionary.com/browse/inside-voice",
+      "https://www.merriam-webster.com/dictionary/outside%20voice",
+      "https://www.oxfordlearnersdictionaries.com/definition/english/tiptoe_2",
+      "https://www.merriam-webster.com/dictionary/tiptoe"
+    ],
+    "note": "거실·둘째 낮잠 장면(지난 7편: 눈·뜨거움·칭찬·옷입기·마트·기저귀·그네와 겹치지 않음). 검증 지적 반영: inside voice는 '1970년대부터 쓰인 기록'(사전 등재 아님), 아기는 방에서 자는 것으로 위치 통일, '집 안 목소리'→'실내 목소리'. 영상: 블록이 첫째 다리와 겹치지 않게, 입에 댄 손에 윤곽선."
+  },
+  {
+    "date": "2026-12-12",
+    "question": "아빠, 내 그림자가 아빠보다 커! 나 거인 됐어!",
+    "category": "과학·자연",
+    "media": "20261212-winter-shadow.mp4",
+    "sources": [
+      "https://astro.kasi.re.kr/file/astro_almanac_pdf/20231023135218580.pdf",
+      "https://astro.kasi.re.kr/learning/pageView/5142",
+      "https://www.kasi.re.kr/file/1764661238731_1.pdf",
+      "https://pveducation.org/pvcdrom/properties-of-sunlight/elevation-angle",
+      "https://ess.uci.edu/~yu/class/ess5/Chapter.2.solar_radiation_season_files/v3_slide0101.htm",
+      "https://gml.noaa.gov/grad/solcalc/solareqns.PDF",
+      "https://sites.psu.edu/kregenow/teaching/solstice-explained",
+      "https://www.cbsnews.com/pittsburgh/news/hey-ray-long-winter-shadows",
+      "https://www.pbs.org/wnet/nature/blog/shadow-season",
+      "https://openstax.org/books/astronomy/pages/4-2-the-seasons",
+      "https://pwg.gsfc.nasa.gov/stargaze/Sunangle.htm"
+    ],
+    "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 백혈구를 그려야 해서 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(겨울 한낮 그림자는 여름의 약 7배: 서울 남중고도 29°↔76°, 천문연 역서 표+NOAA 식 계산, 오후 3시 19°=키의 약 2.8배). 검증 지적 반영: 2026 동지는 KST 12/22, 출처 표현 '천문대 자료와 서울 위치로 계산', '저보다'→'제 키보다', 기울기 설명이 거리 착각 안 되게, 손전등 눈 주의. 9/28 그림자(따라와) 편의 이어짐."
+  }
 ]
