@@ -1014,5 +1014,26 @@
    "https://pwg.gsfc.nasa.gov/stargaze/Sunangle.htm"
   ],
   "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 백혈구를 그려야 해서 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(겨울 한낮 그림자는 여름의 약 7배: 서울 남중고도 29°↔76°, 천문연 역서 표+NOAA 식 계산, 오후 3시 19°=키의 약 2.8배). 검증 지적 반영: 2026 동지는 KST 12/22, 출처 표현 '천문대 자료와 서울 위치로 계산', '저보다'→'제 키보다', 기울기 설명이 거리 착각 안 되게, 손전등 눈 주의. 9/28 그림자(따라와) 편의 이어짐."
+ },
+ {
+  "date": "2026-12-13",
+  "question": "아빠, 내 손톱에 하얀 점 생겼어! 우유 안 먹어서 그래?",
+  "category": "과학·자연",
+  "media": "20261213-nail-white-spot.mp4",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8809498",
+   "https://my.clevelandclinic.org/health/symptoms/25243-white-spots-on-nails",
+   "https://my.clevelandclinic.org/health/body/24734-nail-matrix",
+   "https://www.yahoo.com/news/white-spots-nails-arent-vitamin-201655280.html",
+   "https://huffingtonpost.co.uk/entry/white-marks-on-nails-why_uk_64f5b07be4b04a65c3cb8424",
+   "https://www.healthline.com/health/white-spots-on-nails",
+   "https://dermnetnz.org/topics/white-nails/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4037686",
+   "https://pubmed.ncbi.nlm.nih.gov/19744178/",
+   "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=112380",
+   "https://pubmed.ncbi.nlm.nih.gov/8647987/",
+   "https://kormedi.com/2903458/"
+  ],
+  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(손톱 작은 하얀 점은 대개 손톱 뿌리를 부딪친 흔적, 아이에게 흔함, 칼슘·철분 부족 아님(Am J Clin Dermatol 2022 리뷰), 몇 주 뒤에야 보임). 검증 지적 반영: 반전을 시간차 먼저로, '아마'·'대개' 넣어 단정 완화, '생길 수 있어요', 어른 손톱 3.5mm, 발톱 '두 배쯤·1년 가까이', 진료 기준 보완, 반달은 엄지에서 잘 보임, 출처 약한 '손톱엔 신경 없음' 꼬리질문을 '손톱 깨물어도?'로 교체. 영상: 블록에 쿵→해·달(몇 주 뒤)→점이 살 밑에서 나와 끝까지→싹둑."
  }
 ]
