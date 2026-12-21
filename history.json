@@ -1269,5 +1269,26 @@
    "https://medicalxpress.com/news/2014-09-brain-scans-reveal-true-nature.html"
   ],
   "note": "소재 목록 바닥남 → 네 관문으로 직접 고름(자기 전 벽 밀기, 콘스탐 현상). 검증 반영: '계속 밀고 있다'→'조금 있다가 또 힘을 준다', 안 되는 사람 비율·짧게 밀면 안 뜰 수 있음·부상/심장 주의 추가. 영상: 벽 꾹(어깨 불) → 힘 빼면 꺼짐 → 혼자 또 켜지며 팔이 둥실."
+ },
+ {
+  "date": "2026-12-22",
+  "question": "아빠, 달이 작아졌어! 아까는 엄청 컸는데!",
+  "category": "과학·자연",
+  "media": "20261222-moon-shrink.mp4",
+  "sources": [
+   "https://science.nasa.gov/earth/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+   "https://science.nasa.gov/science-news/science-at-nasa/2005/20jun_moonillusiononp/",
+   "https://www.nationalgeographic.com/science/article/moon-illusion-explained-horizon-size-supermoon-space-science",
+   "https://www.scientificamerican.com/article/why-does-the-moon-look-bigger-near-the-horizon/",
+   "https://learninglink.oup.com/public/files/cdn/wolfe4e/essay06.03.html",
+   "https://www.timeanddate.com/astronomy/moon/horizon.html",
+   "https://skyandtelescope.org/stargazing-and-observing/moon-illusion-confusion11252015/",
+   "https://www.livescience.com/space/the-moon/why-does-the-moon-look-larger-when-its-on-the-horizon",
+   "https://www.timeshighereducation.com/node/85829",
+   "https://space.com/stargazing/december-full-moon-2026-when-where-and-how-to-see-the-cold-moon",
+   "https://www.nationalgeographic.com/science/article/december-2026-supermoon",
+   "https://starwalk.space/en/news/full-moon-december-cold-moon"
+  ],
+  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(하원길 큰 달·달 착시, 24일 크리스마스이브 보름달 주간). 서울 월출·고도는 PyEphem 계산. 검증 반영: 반전을 '낮은 달이 1.5%쯤 더 작음'으로, 엄지→검지손톱, '정답 없음'→'하나로 정리된 정답 없음', 휴지심 '덜 커 보여요', 슈퍼문 '보름달 중 제일 가까움·눈으론 잘 모름', 24일 월출 방향·시각. 영상: 큰 달→작은 달(아이 느낌) → 아이 눈으로 검지손톱이 낮은 달·높은 달을 똑같이 쏙 가림, 아까 달 자리 점선."
  }
 ]
