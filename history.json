@@ -1506,26 +1506,6 @@
  },
  {
   "date": "2026-12-29",
-  "question": "아빠, 이거 내 목소리 아니야! 누가 내 흉내 냈어!",
-  "category": "과학·자연",
-  "media": "20261229-my-voice.mp4",
-  "sources": [
-   "https://scientificamerican.com/article/why-does-my-voice-sound-different",
-   "https://theconversation.com/why-do-we-hate-the-sound-of-our-own-voices-158376",
-   "https://whyy.org/segments/why-do-our-recorded-voices-sound-strange-to-us/",
-   "https://kids.frontiersin.org/articles/10.3389/frym.2025.1480846",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9929504",
-   "https://en.wikipedia.org/wiki/Occlusion_effect",
-   "https://etsmtl.ca/en/news/when-earplugs-become-annoying-occlusion-effect",
-   "https://www.scientificamerican.com/article/new-earplugs-wont-amplify-the-sound-of-your-own-voice/",
-   "https://pure.psu.edu/en/publications/i-like-my-voice-better-self-enhancement-bias-in-perceptions-of-vo/",
-   "https://sciencedaily.com/releases/2013/09/130912112733.htm",
-   "https://www.discovermagazine.com/why-the-sound-of-your-voice-makes-you-cringe-42563"
-  ],
-  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름(녹음 속 내 목소리: 공기+뼈 두 길, 녹음엔 공기 길만, 귀 막으면 더 크게). 검증 반영: 반전 둘째 문장에 2013 Hughes & Harrison(80명, 자기 목소리 섞인 걸 안 알림, 남들보다 후하게), '대부분 모르고'→'알려 주지 않았어요', 귀 막기는 손바닥 또는 씻은 손가락 끝·평소 목소리, '뼈 길로 듣는 네 목소리'→'바람 길이 막히니까 뼈 길 소리가 크게', 되묻기 '엄마 목소리'로. 영상: 차 뒷자리 휴대폰 속 내 목소리 → 아이 '아~': 주황 동그라미(바람 길, 머리 밖)·파란 물결(뼈 길, 머리 안), 옆 휴대폰엔 주황만 닿음."
- },
- {
-  "date": "2026-12-29",
   "question": "Let's fold the laundry.",
   "category": "appa say",
   "media": "20261229-say-fold-the-laundry.mp4",
@@ -1538,5 +1518,25 @@
    "https://www.nhs.uk/best-start-in-life/baby/learning-to-talk/first-sounds-0-to-6-months/"
   ],
   "note": "거실, 마른 빨래 개기(첫째 양말 짝 맞추기, 아기는 매트). 지난 7편(그림책·재채기·산책·선물·사진·현관·식탁·계단)과 겹치지 않음. 검증 반영: do the laundry/fold 설명 정리(세탁기 장면 튐 제거), laundry 발음 '론과 란 사이', fold 끝 모음 붙이지 않기, The baby's!, Whose sock is this? 추가, '금방 끝나요' 과장 수정."
+ },
+ {
+  "date": "2026-12-29",
+  "question": "아빠, 차가 이렇게 빨리 가는데 공이 왜 내 손에 다시 와?",
+  "category": "과학·자연",
+  "media": "20261229-car-ball.mp4",
+  "sources": [
+   "https://van.physics.illinois.edu/ask/listing/141",
+   "https://physicslabs.colorado.edu/demos/mechanics/motion-in-two-dimensions/projectile-motion/cart-with-cannon/",
+   "https://mathshistory.st-andrews.ac.uk/Extras/Galileo_Dialogue",
+   "https://www.yorku.ca/menary/courses/phys1000/galquote.pdf",
+   "https://lecdem.physics.umd.edu/question-of-the-week-archive/254-qotw-058-with-answer.html",
+   "https://www.ipm.org/show/amomentofscience/2019-09-16/forward-momentum",
+   "https://www.physicsclassroom.com/mmedia/newtlaws/cci.cfm",
+   "https://canadasafetycouncil.org/the-perils-of-messy-cars/",
+   "https://enroute.aircanada.com/en/article/how-is-the-cruising-speed-of-an-airplane-measured",
+   "https://www.flyingmag.com/guides/how-fast-do-commerical-planes-fly/",
+   "https://m.seoul.co.kr/news/2018/09/28/20180928012020"
+  ],
+  "note": "소재 목록 바닥남(1~11 사용, 6번 초록 콧물은 영상 기준으로 건너뜀) → 네 관문으로 직접 고름. 처음 고른 '녹음 속 내 목소리'는 10/5 '이거 내 목소리 아니야!'(시트 24행, history.json엔 없음)와 같아 시트 B를 검토로 막고 버림(원고함 2026-12-29.json). 귤 껍질 풍선은 가황 풍선은 안 터진다는 자료(ChemEd X)로 버림. 반전: 얼굴 높이(30cm, 체공 0.49초) 던진 공이 시속 80km면 길에선 11m 날아감(코드 계산). 검증 반영: 갈릴레오 '닫힌 선실'·'구별이 안 된다', 무지개→길고 납작하게(버스 한 대 길이), 카시트·창문 닫기·운전 안 하는 어른, 걷기 실험은 양말 뭉치+선 긋기, 급정거 '날아가거나 굴러가', 비행기 흔들림·옆 사람. 영상: 차 안 톡톡 → 길가에서 본 같은 순간, 차와 함께 가는 공의 점선 자국과 던진 곳·받은 곳 깃발."
  }
 ]
